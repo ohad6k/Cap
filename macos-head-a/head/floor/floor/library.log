@@ -1,0 +1,18 @@
+[2m2026-11-27T11:57:46.182085Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m13814 [3mexecutable[0m[2m=[0m/Users/runner/_work/_temp/bin/cap-gpui
+[2m2026-11-27T11:57:46.182692Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=13807 started=2026-11-27T11:57:28.118Z version=0.6.3
+[2m2026-11-27T11:57:46.183021Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_exception_guard[0m[2m:[0m guarded the Touch Bar finder's observation teardown
+[2m2026-11-27T11:57:46.212209Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m dock icon set [3mfrom_installed_app[0m[2m=[0mfalse
+[2m2026-11-27T11:57:46.234311Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T11:57:46.234553Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_occlusion[0m[2m:[0m installed macOS occlusion shim [3mname[0m[2m=[0mGPUIWindow
+[2m2026-11-27T11:57:46.234593Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_occlusion[0m[2m:[0m installed macOS occlusion shim [3mname[0m[2m=[0mGPUIPanel
+[2m2026-11-27T11:57:46.234605Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m installed frame-constraint shim on GPUIWindow
+[2m2026-11-27T11:57:46.234611Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m installed frame-constraint shim on GPUIPanel
+[2m2026-11-27T11:57:46.235443Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened [3mnumber[0m[2m=[0m49
+[2m2026-11-27T11:57:46.258136Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library window first paint [3mms[0m[2m=[0m22.636792
+[2m2026-11-27T11:57:46.270552Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m installed main window material [3mkind[0m[2m=[0mVibrancy
+[2m2026-11-27T11:57:46.279759Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m main window hidden
+[2m2026-11-27T11:57:46.286434Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library scanned [3mitems[0m[2m=[0m1 [3mms[0m[2m=[0m15.817959
+[2m2026-11-27T11:57:46.321323Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m1 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m0
+[2m2026-11-27T11:57:46.338514Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library visuals ready [3mhits[0m[2m=[0m0 [3mmisses[0m[2m=[0m1 [3mms[0m[2m=[0m47.312875
+[2m2026-11-27T11:57:49.257539Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m shared wgpu device ready [3melapsed_ms[0m[2m=[0m11.693999999999999 [3msoftware[0m[2m=[0mfalse
+[2m2026-11-27T11:57:49.383597Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m7.795166 [3mrenderer_ms[0m[2m=[0mSome(125.99808300000001)

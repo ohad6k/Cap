@@ -1,0 +1,15 @@
+[2m2026-11-27T11:57:28.117093Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m13807 [3mexecutable[0m[2m=[0m/Users/runner/_work/_temp/bin/cap-gpui
+[2m2026-11-27T11:57:28.118144Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=13721 started=2026-11-27T11:52:31.489Z version=0.6.3
+[2m2026-11-27T11:57:28.118541Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_exception_guard[0m[2m:[0m guarded the Touch Bar finder's observation teardown
+[2m2026-11-27T11:57:28.155190Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m dock icon set [3mfrom_installed_app[0m[2m=[0mfalse
+[2m2026-11-27T11:57:28.235442Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T11:57:28.235691Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_occlusion[0m[2m:[0m installed macOS occlusion shim [3mname[0m[2m=[0mGPUIWindow
+[2m2026-11-27T11:57:28.235776Z[0m [32m INFO[0m [2mcap_gpui::platform::macos_occlusion[0m[2m:[0m installed macOS occlusion shim [3mname[0m[2m=[0mGPUIPanel
+[2m2026-11-27T11:57:28.235806Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m installed frame-constraint shim on GPUIWindow
+[2m2026-11-27T11:57:28.235814Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m installed frame-constraint shim on GPUIPanel
+[2m2026-11-27T11:57:28.236623Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened [3mnumber[0m[2m=[0m43
+[2m2026-11-27T11:57:28.257047Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m installed main window material [3mkind[0m[2m=[0mVibrancy
+[2m2026-11-27T11:57:28.318942Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m1 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m0
+[2m2026-11-27T11:57:28.593255Z[0m [32m INFO[0m [2mcap_gpui::platform::mac[0m[2m:[0m kept the main window's borderless style mask [3mmask[0m[2m=[0m32777
+[2m2026-11-27T11:57:31.294911Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m shared wgpu device ready [3melapsed_ms[0m[2m=[0m13.512 [3msoftware[0m[2m=[0mfalse
+[2m2026-11-27T11:57:31.954471Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m41.834666999999996 [3mrenderer_ms[0m[2m=[0mSome(659.4956669999999)

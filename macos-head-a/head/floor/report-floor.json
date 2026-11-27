@@ -1,0 +1,188 @@
+{
+  "tag": "floor",
+  "volume": "/Volumes/capsmall",
+  "total_mib": 7991,
+  "app": "/Users/runner/_work/_temp/bin/cap-gpui",
+  "timing": {
+    "free_before_mib": 2294,
+    "warning_line": {
+      "available_bytes": 2307571712,
+      "recording_bytes": 92481119,
+      "finalization_bytes": 184962238
+    },
+    "marks": {
+      "warning": 1795780379.536195,
+      "stop_decision": 1795780504.438115,
+      "capture_stopped": 1795780504.522066,
+      "remux_complete": 1795780506.191747,
+      "finished": 1795780506.191952
+    },
+    "stop_line": {
+      "available_bytes": 1757843456,
+      "recording_bytes": 612542412,
+      "finalization_bytes": 1225084824
+    },
+    "free_at_capture_stop_mib": 1669.40625,
+    "recording_at_capture_stop_mib": 625.375,
+    "lowest_free_during_save_mib": 1113.90625,
+    "peak_extra_during_save_mib": 555.5,
+    "peak_extra_multiple": 0.888,
+    "free_after_save_mib": 1703.67578125,
+    "save_secs": 1.67
+  },
+  "log": [
+    "2026-11-27T11:52:31.929522Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=1",
+    "2026-11-27T11:52:59.536195Z  WARN cap_gpui::session: Recording storage is low; stopping soon to save the recording available_bytes=2307571712 recording_bytes=92481119 finalization_bytes=184962238",
+    "2026-11-27T11:55:04.438115Z  WARN cap_gpui::session: Recording storage is low; stopping to save the recording available_bytes=1757843456 recording_bytes=612542412 finalization_bytes=1225084824",
+    "2026-11-27T11:55:04.522066Z  INFO cap_recording::studio_recording: Studio capture pipelines stopped elapsed_ms=83.556917",
+    "2026-11-27T11:55:05.610944Z  INFO cap_recording::recording_finalization: Validating finalized display video: \"/Volumes/capsmall/recordings/Apple Virtual (Display) 2026-11-27 11.52 AM.cap/.recovery-7137132d-f77b-48a5-aca2-e64a510d8c70/staged/content/segments/segment-0/display.mp4\"",
+    "2026-11-27T11:55:06.191375Z  INFO cap_gpui::recording: bridged camera blur into the project config mode=\"off\"",
+    "2026-11-27T11:55:06.191747Z  INFO cap_gpui::recording: Studio stop remux complete elapsed_ms=1642.756625",
+    "2026-11-27T11:55:06.191952Z  INFO cap_gpui::session: recording finished dir=/Volumes/capsmall/recordings/Apple Virtual (Display) 2026-11-27 11.52 AM.cap"
+  ],
+  "normalization": {
+    "validating": 1,
+    "normalizing": 0
+  },
+  "projects": [
+    "Apple Virtual (Display) 2026-11-27 11.52 AM.cap"
+  ],
+  "status_after_stop": "{\"status\": \"Complete\"}",
+  "crashed": false,
+  "capture_secs": 151.49378609657288,
+  "respawn_dirs": [],
+  "free_after_stop_mib": 1703,
+  "recording_bytes_after_stop": 619794036,
+  "listing": [
+    [
+      ".recovery-7137132d-f77b-48a5-aca2-e64a510d8c70/original-project-config.json",
+      3318
+    ],
+    [
+      ".recovery-7137132d-f77b-48a5-aca2-e64a510d8c70/original-recording-meta.json",
+      679
+    ],
+    [
+      ".recovery-7137132d-f77b-48a5-aca2-e64a510d8c70/publication-receipt.json",
+      936
+    ],
+    [
+      ".recovery-7137132d-f77b-48a5-aca2-e64a510d8c70/staged/content/cursors/cursor_0.png",
+      15278
+    ],
+    [
+      ".recovery.lock",
+      0
+    ],
+    [
+      "content/cursors/cursor_0.png",
+      15278
+    ],
+    [
+      "content/segments/segment-0/cursor.json",
+      195
+    ],
+    [
+      "content/segments/segment-0/display.mp4",
+      618960406
+    ],
+    [
+      "content/segments/segment-0/keyboard.bin",
+      7
+    ],
+    [
+      "content/segments/segment-0/start-times.json",
+      68
+    ],
+    [
+      "project-config.json",
+      3305
+    ],
+    [
+      "recording-meta.json",
+      681
+    ],
+    [
+      "screenshots/display.jpg",
+      793885
+    ]
+  ],
+  "listing_count": 13,
+  "filler_mib": 5666,
+  "tracks": {
+    "files": [
+      {
+        "path": "content/segments/segment-0/display.mp4",
+        "bytes": 618960406,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": 149.75,
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "codec_name": "h264",
+            "nb_read_frames": "4572",
+            "nb_read_packets": "4572",
+            "width": 1920,
+            "height": 1200,
+            "avg_frame_rate": "18288/599",
+            "sample_rate": null,
+            "channels": null,
+            "duration": "149.750000"
+          }
+        ],
+        "decode_errors": {
+          "count": 0,
+          "tail": [],
+          "exit": 0
+        }
+      }
+    ],
+    "meta_paths": [
+      {
+        "path": "content/segments/segment-0/display.mp4",
+        "exists": true,
+        "is_dir": false
+      }
+    ],
+    "meta_segments": 1,
+    "meta": {
+      "platform": "MacOS",
+      "pretty_name": "Apple Virtual (Display) 2026-11-27 11.52 AM",
+      "sharing": null,
+      "segments": [
+        {
+          "display": {
+            "path": "content/segments/segment-0/display.mp4",
+            "fps": 60,
+            "start_time": 0.007923708
+          },
+          "cursor": "content/segments/segment-0/cursor.json",
+          "keyboard": "content/segments/segment-0/keyboard.bin"
+        }
+      ],
+      "cursors": {
+        "0": {
+          "imagePath": "content/cursors/cursor_0.png",
+          "hotspot": {
+            "x": 0.23529411764705882,
+            "y": 0.17391304347826086
+          },
+          "shape": "MacOS|Arrow"
+        }
+      },
+      "status": {
+        "status": "Complete"
+      },
+      "cursorShapeVersion": 1
+    }
+  },
+  "relaunch_lines": [],
+  "library_visuals": "{\"version\":1,\"items\":{\"path:/Volumes/capsmall/recordings/Apple Virtual (Display) 2026-11-27 11.52 AM.cap\":{\"stamp\":\"f333e7b3faad22e3\",\"durationMs\":149750}}}",
+  "library_lines": [
+    "2026-11-27T11:57:46.258136Z  INFO cap_gpui::library_window: library window first paint ms=22.636792",
+    "2026-11-27T11:57:46.286434Z  INFO cap_gpui::library_window: library scanned items=1 ms=15.817959",
+    "2026-11-27T11:57:46.338514Z  INFO cap_gpui::library_window: library visuals ready hits=0 misses=1 ms=47.312875"
+  ],
+  "status_final": "{\"status\": \"Complete\"}"
+}
