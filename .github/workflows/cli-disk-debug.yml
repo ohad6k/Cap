@@ -1,0 +1,54 @@
+name: CLI low disk debug (scratch)
+
+on:
+  push:
+    branches:
+      - ci/cli-disk-debug
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: never
+  BASE_SHA: d56f001a317ae1ce74b9c08979be64696730a321
+
+jobs:
+  macos:
+    name: macOS APFS
+    runs-on: macos-15
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup
+        uses: ./.github/actions/engine-verify-setup
+        with:
+          target: aarch64-apple-darwin
+          tier: fast
+      - name: Build head and base
+        run: bash .github/cli-disk/build.sh ""
+      - name: Small APFS volume, stimulus, permissions
+        run: |
+          set -euo pipefail
+          hdiutil create -size 4g -fs APFS -volname capsmall "$RUNNER_TEMP/capsmall.dmg"
+          hdiutil attach -nobrowse "$RUNNER_TEMP/capsmall.dmg"
+          mount | grep " on /Volumes/capsmall "
+          df -k /Volumes/capsmall
+          brew install ffmpeg >/dev/null
+          python3 -m pip install --user --break-system-packages psutil >/dev/null 2>&1 || python3 -m pip install --user psutil >/dev/null 2>&1 || true
+          sudo mdutil -a -i off || true
+          for client in "$PWD/target/ci-verify/cap-head" "$PWD/target/ci-verify/cap-base"; do
+            row="INSERT OR REPLACE INTO access (service,client,client_type,auth_value,auth_reason,auth_version,indirect_object_identifier,flags,last_modified) VALUES ('kTCCServiceScreenCapture','$client',1,2,4,1,'UNUSED',0,$(date +%s));"
+            sudo sqlite3 "/Library/Application Support/com.apple.TCC/TCC.db" "$row" || true
+          done
+      - name: Cases
+        run: |
+          ffplay -loglevel error -f lavfi -i "color=c=gray:s=960x540:r=60,noise=alls=100:allf=t+u" -fs -an -window_title capnoise > /dev/null 2>&1 &
+          sleep 3
+          bash .github/cli-disk/run-debug.sh /Volumes/capsmall "$RUNNER_TEMP/roomy" "$RUNNER_TEMP/out" "$PWD/target/ci-verify/cap-head" "$PWD/target/ci-verify/cap-base"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cli-disk-debug-macos
+          path: ${{ runner.temp }}/out
+          retention-days: 3
+
