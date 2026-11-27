@@ -1,0 +1,12 @@
+[2m2026-11-27T11:57:09.399957Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m7044 [3mexecutable[0m[2m=[0m/home/runner/work/_temp/build/cap-gpui
+[2m2026-11-27T11:57:09.400574Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=6972 started=2026-11-27T11:56:53.267Z version=0.6.3
+[2m2026-11-27T11:57:09.404188Z[0m [32m INFO[0m [2mcap_gpui::linux_portal_id[0m[2m:[0m the portals did not take Cap's app id [3merror[0m[2m=[0mZBus Error: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.portal.Desktop was not provided by any .service files [3mattempt[0m[2m=[0m1
+[2m2026-11-27T11:57:09.612652Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T11:57:09.612829Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mfalse [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T11:57:09.613571Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened
+[2m2026-11-27T11:57:09.766453Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library window first paint [3mms[0m[2m=[0m152.810709
+[2m2026-11-27T11:57:09.788430Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library scanned [3mitems[0m[2m=[0m1 [3mms[0m[2m=[0m22.033887
+[2m2026-11-27T11:57:09.788645Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m2 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m0
+[2m2026-11-27T11:57:09.835512Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library visuals ready [3mhits[0m[2m=[0m0 [3mmisses[0m[2m=[0m1 [3mms[0m[2m=[0m46.711921000000004
+[2m2026-11-27T11:57:09.888691Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mfalse [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T11:57:12.617437Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m3.552904 [3mrenderer_ms[0m[2m=[0mNone

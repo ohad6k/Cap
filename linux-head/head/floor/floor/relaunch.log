@@ -1,0 +1,9 @@
+[2m2026-11-27T11:56:53.266331Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m6972 [3mexecutable[0m[2m=[0m/home/runner/work/_temp/build/cap-gpui
+[2m2026-11-27T11:56:53.266996Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=6618 started=2026-11-27T11:52:52.109Z version=0.6.3
+[2m2026-11-27T11:56:53.269388Z[0m [32m INFO[0m [2mcap_gpui::linux_portal_id[0m[2m:[0m the portals did not take Cap's app id [3merror[0m[2m=[0mZBus Error: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.portal.Desktop was not provided by any .service files [3mattempt[0m[2m=[0m1
+[2m2026-11-27T11:56:53.476147Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T11:56:53.476287Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mfalse [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T11:56:53.476983Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened
+[2m2026-11-27T11:56:53.495749Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m2 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m0
+[2m2026-11-27T11:56:53.747554Z[0m [32m INFO[0m [2mcap_recording::sources::screen_capture::linux[0m[2m:[0m X11 capture using MIT-SHM [3mbytes[0m[2m=[0m8294464
+[2m2026-11-27T11:56:56.481661Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m3.698376 [3mrenderer_ms[0m[2m=[0mNone

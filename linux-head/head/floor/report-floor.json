@@ -1,0 +1,206 @@
+{
+  "tag": "floor",
+  "volume": "/mnt/capsmall",
+  "total_mib": 5959,
+  "app": "/home/runner/work/_temp/build/cap-gpui",
+  "timing": {
+    "free_before_mib": 2299,
+    "warning_line": {
+      "available_bytes": 2344288256,
+      "recording_bytes": 67353999,
+      "finalization_bytes": 202061997
+    },
+    "marks": {
+      "warning": 1795780397.424526,
+      "stop_decision": 1795780505.463491,
+      "capture_stopped": 1795780505.489612,
+      "remux_complete": 1795780507.48015,
+      "finished": 1795780507.480348
+    },
+    "stop_line": {
+      "available_bytes": 1937268736,
+      "recording_bytes": 474237566,
+      "finalization_bytes": 1422712698
+    },
+    "free_at_capture_stop_mib": 1843.74609375,
+    "recording_at_capture_stop_mib": 456.25,
+    "lowest_free_during_save_mib": 931.38671875,
+    "peak_extra_during_save_mib": 912.359375,
+    "peak_extra_multiple": 2.0,
+    "free_after_save_mib": 1843.04296875,
+    "save_secs": 1.991
+  },
+  "log": [
+    "2026-11-27T11:52:53.459521Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=2 displays=1 windows=1",
+    "2026-11-27T11:53:17.424526Z  WARN cap_gpui::session: Recording storage is low; stopping soon to save the recording available_bytes=2344288256 recording_bytes=67353999 finalization_bytes=202061997",
+    "2026-11-27T11:55:05.463491Z  WARN cap_gpui::session: Recording storage is low; stopping to save the recording available_bytes=1937268736 recording_bytes=474237566 finalization_bytes=1422712698",
+    "2026-11-27T11:55:05.489612Z  INFO cap_recording::studio_recording: Studio capture pipelines stopped elapsed_ms=25.565261",
+    "2026-11-27T11:55:06.290810Z  INFO cap_recording::recording_finalization: Validating finalized display video: \"/mnt/capsmall/recordings/capnoise (Window) 2026-11-27 11.52 AM.cap/.recovery-4dce483f-fed9-4334-b50a-ca48ea893096/staged/content/segments/segment-0/display.mp4\"",
+    "2026-11-27T11:55:07.479755Z  INFO cap_gpui::recording: bridged camera blur into the project config mode=\"off\"",
+    "2026-11-27T11:55:07.480150Z  INFO cap_gpui::recording: Studio stop remux complete elapsed_ms=1988.395101",
+    "2026-11-27T11:55:07.480348Z  INFO cap_gpui::session: recording finished dir=/mnt/capsmall/recordings/capnoise (Window) 2026-11-27 11.52 AM.cap"
+  ],
+  "normalization": {
+    "validating": 1,
+    "normalizing": 0
+  },
+  "projects": [
+    "capnoise (Window) 2026-11-27 11.52 AM.cap"
+  ],
+  "status_after_stop": "{\"status\": \"Complete\"}",
+  "crashed": false,
+  "capture_secs": 129.66752529144287,
+  "respawn_dirs": [],
+  "free_after_stop_mib": 1843,
+  "recording_bytes_after_stop": 479065418,
+  "listing": [
+    [
+      ".recovery-4dce483f-fed9-4334-b50a-ca48ea893096/original-project-config.json",
+      3317
+    ],
+    [
+      ".recovery-4dce483f-fed9-4334-b50a-ca48ea893096/original-recording-meta.json",
+      803
+    ],
+    [
+      ".recovery-4dce483f-fed9-4334-b50a-ca48ea893096/publication-receipt.json",
+      926
+    ],
+    [
+      ".recovery-4dce483f-fed9-4334-b50a-ca48ea893096/staged/content/cursors/cursor_0.png",
+      932
+    ],
+    [
+      ".recovery-4dce483f-fed9-4334-b50a-ca48ea893096/staged/content/cursors/cursor_1.png",
+      73
+    ],
+    [
+      ".recovery.lock",
+      0
+    ],
+    [
+      "content/cursors/cursor_0.png",
+      932
+    ],
+    [
+      "content/cursors/cursor_1.png",
+      73
+    ],
+    [
+      "content/segments/segment-0/cursor.json",
+      417
+    ],
+    [
+      "content/segments/segment-0/display.mp4",
+      478258592
+    ],
+    [
+      "content/segments/segment-0/keyboard.bin",
+      7
+    ],
+    [
+      "content/segments/segment-0/start-times.json",
+      68
+    ],
+    [
+      "project-config.json",
+      3309
+    ],
+    [
+      "recording-meta.json",
+      805
+    ],
+    [
+      "screenshots/display.jpg",
+      795164
+    ]
+  ],
+  "listing_count": 15,
+  "filler_mib": 3643,
+  "tracks": {
+    "files": [
+      {
+        "path": "content/segments/segment-0/display.mp4",
+        "bytes": 478258592,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": 128.031122,
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "codec_name": "h264",
+            "nb_read_frames": "7682",
+            "nb_read_packets": "7682",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "691380000/11522801",
+            "sample_rate": null,
+            "channels": null,
+            "duration": "128.031122"
+          }
+        ],
+        "decode_errors": {
+          "count": 1,
+          "tail": [
+            "[null @ 0x557558fb34c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 421 >= 421"
+          ],
+          "exit": 0
+        }
+      }
+    ],
+    "meta_paths": [
+      {
+        "path": "content/segments/segment-0/display.mp4",
+        "exists": true,
+        "is_dir": false
+      }
+    ],
+    "meta_segments": 1,
+    "meta": {
+      "platform": "Linux",
+      "pretty_name": "capnoise (Window) 2026-11-27 11.52 AM",
+      "sharing": null,
+      "segments": [
+        {
+          "display": {
+            "path": "content/segments/segment-0/display.mp4",
+            "fps": 60,
+            "start_time": 0.016042886
+          },
+          "cursor": "content/segments/segment-0/cursor.json",
+          "keyboard": "content/segments/segment-0/keyboard.bin"
+        }
+      ],
+      "cursors": {
+        "0": {
+          "imagePath": "content/cursors/cursor_0.png",
+          "hotspot": {
+            "x": 0.125,
+            "y": 0.041666666666666664
+          },
+          "shape": null
+        },
+        "1": {
+          "imagePath": "content/cursors/cursor_1.png",
+          "hotspot": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "shape": null
+        }
+      },
+      "status": {
+        "status": "Complete"
+      },
+      "cursorShapeVersion": 1
+    }
+  },
+  "relaunch_lines": [],
+  "library_visuals": "{\"version\":1,\"items\":{\"path:/mnt/capsmall/recordings/capnoise (Window) 2026-11-27 11.52 AM.cap\":{\"stamp\":\"fa5ce8f297287595\",\"durationMs\":128031}}}",
+  "library_lines": [
+    "2026-11-27T11:57:09.766453Z  INFO cap_gpui::library_window: library window first paint ms=152.810709",
+    "2026-11-27T11:57:09.788430Z  INFO cap_gpui::library_window: library scanned items=1 ms=22.033887",
+    "2026-11-27T11:57:09.835512Z  INFO cap_gpui::library_window: library visuals ready hits=0 misses=1 ms=46.711921000000004"
+  ],
+  "status_final": "{\"status\": \"Complete\"}"
+}

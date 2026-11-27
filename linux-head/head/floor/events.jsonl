@@ -1,0 +1,32 @@
+{"scenario": "save", "tag": "floor", "free_mib": 5943, "total_mib": 5959, "kind": "start", "t": 1795780348.4056718, "clock": "11:52:28"}
+{"target_mib": 2300, "free_mib": 2299, "filler_mib": 3643, "kind": "fill", "t": 1795780368.0925472, "clock": "11:52:48"}
+{"pids": [6596], "kind": "stimulus", "t": 1795780372.0940742, "clock": "11:52:52"}
+{"tag": "floor", "pid": 6618, "env": {"CAP_GPUI_AUTO_RECORD": "studio:7200", "CAP_GPUI_AUTO_OVERLAY": "window", "CAP_GPUI_AUTO_WINDOW": "capnoise"}, "app": "/home/runner/work/_temp/build/cap-gpui", "kind": "launch", "t": 1795780372.0952046, "clock": "11:52:52"}
+{"label": "floor", "file": "001-floor.png", "kind": "shot", "t": 1795780372.4143682, "clock": "11:52:52"}
+{"kind": "capture-started", "t": 1795780378.4157538, "clock": "11:52:58"}
+{"tag": "floor", "line": "2026-11-27T11:53:17.424526Z  WARN cap_gpui::session: Recording storage is low; stopping soon to save the recording available_bytes=2344288256 recording_bytes=67353999 finalization_bytes=202061997", "free_mib": 2228, "recording_mib": 71, "kind": "log", "t": 1795780398.429028, "clock": "11:53:18"}
+{"label": "floor-transition", "file": "002-floor-transition.png", "kind": "shot", "t": 1795780398.7481222, "clock": "11:53:18"}
+{"label": "floor", "file": "003-floor.png", "kind": "shot", "t": 1795780429.080035, "clock": "11:53:49"}
+{"label": "floor", "file": "004-floor.png", "kind": "shot", "t": 1795780459.4098895, "clock": "11:54:19"}
+{"label": "floor", "file": "005-floor.png", "kind": "shot", "t": 1795780489.7462358, "clock": "11:54:49"}
+{"tag": "floor", "line": "2026-11-27T11:55:05.463491Z  WARN cap_gpui::session: Recording storage is low; stopping to save the recording available_bytes=1937268736 recording_bytes=474237566 finalization_bytes=1422712698", "free_mib": 1387, "recording_mib": 912, "kind": "log", "t": 1795780505.753972, "clock": "11:55:05"}
+{"label": "floor-transition", "file": "006-floor-transition.png", "kind": "shot", "t": 1795780506.0822558, "clock": "11:55:06"}
+{"crashed": false, "capture_secs": 129.66752529144287, "kind": "loop-ended", "t": 1795780508.083281, "clock": "11:55:08"}
+{"label": "floor-stopping", "file": "007-floor-stopping.png", "kind": "shot", "t": 1795780508.353941, "clock": "11:55:08"}
+{"label": "floor-after-stop", "file": "008-floor-after-stop.png", "kind": "shot", "t": 1795780509.4685814, "clock": "11:55:09"}
+{"label": "floor-after-stop", "file": "009-floor-after-stop.png", "kind": "shot", "t": 1795780512.5833683, "clock": "11:55:12"}
+{"label": "floor-after-stop", "file": "010-floor-after-stop.png", "kind": "shot", "t": 1795780518.6978762, "clock": "11:55:18"}
+{"label": "floor-settle", "kind": "timeout", "t": 1795780578.7102344, "clock": "11:56:18"}
+{"label": "floor-settled", "file": "011-floor-settled.png", "kind": "shot", "t": 1795780581.8247607, "clock": "11:56:21"}
+{"tag": "floor", "code": -9, "kind": "kill", "t": 1795780581.8870296, "clock": "11:56:21"}
+{"tag": "relaunch", "pid": 6972, "env": {}, "app": "/home/runner/work/_temp/build/cap-gpui", "kind": "launch", "t": 1795780613.2543871, "clock": "11:56:53"}
+{"label": "relaunch", "kind": "timeout", "t": 1795780627.2565668, "clock": "11:57:07"}
+{"label": "floor-relaunch-main-window", "file": "012-floor-relaunch-main-window.png", "kind": "shot", "t": 1795780627.3708904, "clock": "11:57:07"}
+{"tag": "relaunch", "code": -9, "kind": "kill", "t": 1795780627.3864825, "clock": "11:57:07"}
+{"tag": "library", "pid": 7044, "env": {"CAP_GPUI_AUTO_LIBRARY": "home"}, "app": "/home/runner/work/_temp/build/cap-gpui", "kind": "launch", "t": 1795780629.3874516, "clock": "11:57:09"}
+{"label": "library", "kind": "timeout", "t": 1795780643.3896437, "clock": "11:57:23"}
+{"label": "floor-library-window", "file": "013-floor-library-window.png", "kind": "shot", "t": 1795780643.503802, "clock": "11:57:23"}
+{"label": "floor-library-window-later", "file": "014-floor-library-window-later.png", "kind": "shot", "t": 1795780659.6187432, "clock": "11:57:39"}
+{"label": "floor-library-window-later", "file": "015-floor-library-window-later.png", "kind": "shot", "t": 1795780689.7333431, "clock": "11:58:09"}
+{"tag": "library", "code": -9, "kind": "kill", "t": 1795780689.7491603, "clock": "11:58:09"}
+{"free_mib": 5943, "kind": "unfill", "t": 1795780692.8809328, "clock": "11:58:12"}
