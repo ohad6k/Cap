@@ -1,0 +1,549 @@
+name: Desktop low storage recheck (scratch)
+
+on:
+  push:
+    branches:
+      - ci/lss-recheck
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: never
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  HEAD_SHA: d56f001a317ae1ce74b9c08979be64696730a321
+  BASE_SHA: d56f001a317ae1ce74b9c08979be64696730a321
+
+jobs:
+  macos:
+    name: macOS real app (${{ matrix.ref }} ${{ matrix.part }})
+    runs-on: blacksmith-6vcpu-macos-15
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - ref: head
+            part: a
+            plan: floor instant
+            copies: 2
+    env:
+      TARGET: aarch64-apple-darwin
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref == 'head' && env.HEAD_SHA || env.BASE_SHA }}
+      - uses: actions/checkout@v4
+        with:
+          path: lss
+          sparse-checkout: .github/lss
+
+      - name: Which code
+        run: git log -1 --format='%H %s' && cat lss/.github/lss/instant_case.rs >> apps/desktop-gpui/src/upload/real_app_tests.rs && git status --short
+
+      - name: Small APFS volume
+        run: |
+          set -euo pipefail
+          hdiutil create -size 8g -type SPARSE -fs APFS -volname capsmall "$RUNNER_TEMP/capsmall"
+          hdiutil attach "$RUNNER_TEMP/capsmall.sparseimage"
+          mount | grep " on /Volumes/capsmall "
+          df -k /Volumes/capsmall
+
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: aarch64-apple-darwin
+
+      - uses: ./.github/actions/setup-rust-cache
+        with:
+          target: aarch64-apple-darwin
+          prefix-key: v1-rust-gpui
+          save-cache: "false"
+          workspaces: apps/desktop-gpui -> target
+
+      - name: Run setup
+        run: node scripts/setup.js
+        env:
+          RUST_TARGET_TRIPLE: aarch64-apple-darwin
+
+      - name: Prepare GPUI dependency
+        run: |
+          node scripts/sync-desktop-versions.mjs
+          ./scripts/prepare-gpui-dependency.sh
+
+      - name: Build the app, the hook build, the muxer and the tests
+        env:
+          PLAN: ${{ matrix.plan }}
+        run: |
+          set -euo pipefail
+          for frameworks in \
+            "$GITHUB_WORKSPACE/apps/desktop-gpui/target/$TARGET/debug/Frameworks" \
+            "$GITHUB_WORKSPACE/apps/desktop-gpui/target/$TARGET/Frameworks"; do
+            mkdir -p "$frameworks"
+            ln -sfn "$GITHUB_WORKSPACE/target/Frameworks/Spacedrive.framework" "$frameworks/Spacedrive.framework"
+          done
+          mkdir -p "$RUNNER_TEMP/bin" "$RUNNER_TEMP/Frameworks"
+          ln -sfn "$GITHUB_WORKSPACE/target/Frameworks/Spacedrive.framework" "$RUNNER_TEMP/Frameworks/Spacedrive.framework"
+          cargo +1.95.0 build --manifest-path apps/desktop-gpui/Cargo.toml --locked --target "$TARGET" --bin cap-gpui
+          cp "apps/desktop-gpui/target/$TARGET/debug/cap-gpui" "$RUNNER_TEMP/bin/cap-gpui"
+          if [[ " $PLAN " == *" instant "* ]]; then
+            cargo +1.95.0 test --manifest-path apps/desktop-gpui/Cargo.toml --locked --target "$TARGET" --bin cap-gpui --no-run --message-format=json \
+              | python3 -c 'import json, sys
+          for line in sys.stdin:
+              m = json.loads(line)
+              if m.get("reason") == "compiler-artifact" and m.get("executable") and m["target"]["name"] == "cap-gpui" and m["profile"]["test"]:
+                  print(m["executable"])' > "$RUNNER_TEMP/test-binary"
+            test -s "$RUNNER_TEMP/test-binary"
+          else
+            echo /nonexistent > "$RUNNER_TEMP/test-binary"
+          fi
+          if [[ "$PLAN" == *repair* || "$PLAN" == *normalize* ]]; then
+            git apply lss/.github/lss/force-seek-fail.patch
+            cargo +1.95.0 build --manifest-path apps/desktop-gpui/Cargo.toml --locked --target "$TARGET" --bin cap-gpui
+            cp "apps/desktop-gpui/target/$TARGET/debug/cap-gpui" "$RUNNER_TEMP/bin/cap-gpui-hook"
+            git apply -R lss/.github/lss/force-seek-fail.patch
+          fi
+          if [[ "$PLAN" == *muxer* ]]; then
+            cargo +1.95.0 build --locked -p cap-muxer --target "$TARGET"
+            cp "target/$TARGET/debug/cap-muxer" "$RUNNER_TEMP/bin/cap-muxer"
+            echo "CAP_MUXER_BIN=$RUNNER_TEMP/bin/cap-muxer" >> "$GITHUB_ENV"
+          fi
+          echo "$RUNNER_TEMP/bin/cap-gpui" > "$RUNNER_TEMP/app-binary"
+          shasum -a 256 "$RUNNER_TEMP"/bin/*
+
+      - name: Stimulus tools
+        run: brew install ffmpeg
+
+      - name: Capture permissions, display and audio device
+        run: |
+          set -euo pipefail
+          sudo pmset -a displaysleep 0 sleep 0 disksleep 0
+          caffeinate -u -t 2
+          nohup caffeinate -dimsu > /dev/null 2>&1 &
+          brew install --cask blackhole-2ch
+          brew install switchaudio-osx
+          sudo killall coreaudiod || true
+          for _ in $(seq 1 30); do
+            SwitchAudioSource -a -t output | grep -qx "BlackHole 2ch" && break
+            sleep 1
+          done
+          SwitchAudioSource -s "BlackHole 2ch" -t output
+          SwitchAudioSource -s "BlackHole 2ch" -t input
+          cat "$RUNNER_TEMP/test-binary" > "$RUNNER_TEMP/capture-binaries"
+          ls "$RUNNER_TEMP"/bin/* >> "$RUNNER_TEMP/capture-binaries"
+          echo /usr/sbin/screencapture >> "$RUNNER_TEMP/capture-binaries"
+          python3 -c 'import os, sys; print(os.path.realpath(sys.executable))' >> "$RUNNER_TEMP/capture-binaries"
+          realpath "$(command -v python3)" >> "$RUNNER_TEMP/capture-binaries"
+          p=$$
+          while [ "$p" -gt 1 ]; do
+            ps -o comm= -p "$p"
+            p=$(ps -o ppid= -p "$p" | tr -d ' ')
+          done >> "$RUNNER_TEMP/capture-binaries"
+          db="/Library/Application Support/com.apple.TCC/TCC.db"
+          user_db="$HOME/Library/Application Support/com.apple.TCC/TCC.db"
+          approvals="$HOME/Library/Group Containers/group.com.apple.replayd/ScreenCaptureApprovals.plist"
+          mkdir -p "$(dirname "$approvals")"
+          now=$(date +%s)
+          until=$(date -u -v+1y '+%a %b %d %H:%M:%S GMT %Y')
+          sort -u "$RUNNER_TEMP/capture-binaries" | grep '^/' | while read -r client; do
+            for service in kTCCServiceScreenCapture kTCCServiceMicrophone; do
+              row="INSERT OR REPLACE INTO access (service,client,client_type,auth_value,auth_reason,auth_version,indirect_object_identifier,flags,last_modified) VALUES ('$service','$client',1,2,4,1,'UNUSED',0,$now);"
+              sudo sqlite3 "$db" "$row"
+              sqlite3 "$user_db" "$row"
+            done
+            /usr/libexec/PlistBuddy -c "Add :$client date $until" "$approvals" >/dev/null 2>&1 || true
+            echo "granted $client"
+          done
+          killall tccd || true
+          sudo killall tccd || true
+          sleep 2
+          bounds=$(osascript -e 'tell application "Finder" to get bounds of window of desktop' | tr -d ' ')
+          echo "display bounds $bounds"
+          w=$(echo "$bounds" | cut -d, -f3); h=$(echo "$bounds" | cut -d, -f4)
+          echo "DISPLAY_W=$w" >> "$GITHUB_ENV"; echo "DISPLAY_H=$h" >> "$GITHUB_ENV"
+
+      - name: Journeys
+        env:
+          PLAN: ${{ matrix.plan }}
+          REF: ${{ matrix.ref }}
+          COPIES: ${{ matrix.copies }}
+        run: |
+          set -uo pipefail
+          app="$RUNNER_TEMP/bin/cap-gpui"
+          hook="$RUNNER_TEMP/bin/cap-gpui-hook"
+          out="$RUNNER_TEMP/realapp/$REF"
+          mkdir -p "$out"
+          export PROOF_STIMULUS="[\"ffplay\",\"-loglevel\",\"error\",\"-f\",\"lavfi\",\"-i\",\"color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u\",\"-x\",\"$DISPLAY_W\",\"-y\",\"$DISPLAY_H\",\"-left\",\"0\",\"-top\",\"0\",\"-noborder\",\"-an\",\"-window_title\",\"capnoise\"]"
+          export PROOF_AUDIO_STIMULUS='["ffplay","-nodisp","-loglevel","error","-f","lavfi","-i","sine=frequency=440:beep_factor=4"]'
+          drive() { python3 lss/.github/lss/drive.py "$@" --app "$app" --volume /Volumes/capsmall --copies "$COPIES" 2>&1 | tee -a "$out/drive.log"; }
+          oop='{"outOfProcessMuxer":true}'
+          force='{"CAP_LSF_FORCE_SEEK_FAIL":"all"}'
+          for step in $PLAN; do
+            echo "::group::$step"
+            case "$step" in
+              floor) drive save --tag floor --out "$out/floor" --start-free-mib 2300 ;;
+              audio) drive save --tag audio --out "$out/audio" --start-free-mib 2300 --audio-stimulus \
+                       --env '{"CAP_GPUI_AUTO_NO_MIC":null,"CAP_GPUI_AUTO_MIC":"1","CAP_GPUI_AUTO_SYSTEM_AUDIO":"1"}' ;;
+              pause) drive save --tag pause --out "$out/pause" --start-free-mib 2300 --pause-at 40 --resume-at 55 ;;
+              normalize) drive save --tag normalize --out "$out/normalize" --start-free-mib 4000 --recover-after \
+                           --save-app "$hook" --env "$force" ;;
+              crash) drive save --tag crash --out "$out/crash" --start-free-mib 4000 --kill-app-margin-mib 60 \
+                       --recover-in-place --recover-after ;;
+              crashrepair) drive save --tag crashrepair --out "$out/crashrepair" --start-free-mib 4000 \
+                             --kill-app-margin-mib 60 --recover-in-place --recover-after --save-app "$hook" --env "$force" ;;
+              muxer) drive save --tag muxer --out "$out/muxer" --start-free-mib 4000 --general "$oop" \
+                       --kill-muxer-margin-mib 600 ;;
+              muxerrepair) drive save --tag muxerrepair --out "$out/muxerrepair" --start-free-mib 4000 --general "$oop" \
+                             --kill-muxer-margin-mib 600 --save-app "$hook" --env "$force" --recover-after ;;
+              manual) drive save --tag manual --out "$out/manual" --start-free-mib 5200 \
+                        --squeeze-at-mib 1000 --squeeze-ratio 2.75 ;;
+              instant)
+                drive fill --out "$out/instant" --start-free-mib 2300
+                rm -f "$out/instant-done"
+                python3 lss/.github/lss/drive.py watch --app "$app" --volume /Volumes/capsmall --out "$out/instant" --until-file "$out/instant-done" > "$out/instant/watch.log" 2>&1 &
+                ffplay -loglevel error -f lavfi -i "color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u" -x "$DISPLAY_W" -y "$DISPLAY_H" -left 0 -top 0 -noborder -an -window_title capnoise > /dev/null 2>&1 &
+                stim=$!
+                sleep 4
+                CAP_GPUI_REAL_APP_BIN="$app" CAP_GPUI_REAL_APP_ARTIFACTS="$out/instant/sandboxes" PROOF_RECORDINGS=/Volumes/capsmall/recordings \
+                  "$(cat "$RUNNER_TEMP/test-binary")" low_storage_instant_on_a_small_volume --ignored --nocapture --test-threads=1 \
+                  > "$out/instant/test.log" 2>&1
+                echo "instant test exit $?"
+                kill $stim || true
+                touch "$out/instant-done"
+                sleep 4
+                grep -E "INSTANT_|test result|panicked" "$out/instant/test.log" | cut -c1-4000
+                drive unfill --out "$out/instant"
+                ;;
+            esac
+            echo "::endgroup::"
+          done
+          df -k /Volumes/capsmall
+
+      - name: Publish results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash lss/.github/lss/publish.sh macos-${{ matrix.ref }}-${{ matrix.part }}
+
+  linux-build:
+    name: Build Linux (${{ matrix.ref }})
+    runs-on: blacksmith-8vcpu-ubuntu-2404
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [head]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref == 'head' && env.HEAD_SHA || env.BASE_SHA }}
+      - uses: actions/checkout@v4
+        with:
+          path: lss
+          sparse-checkout: .github/lss
+      - name: Which code
+        run: git log -1 --format='%H %s' && cat lss/.github/lss/instant_case.rs >> apps/desktop-gpui/src/upload/real_app_tests.rs
+      - uses: ./.github/actions/install-desktop-deps
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: x86_64-unknown-linux-gnu
+      - uses: ./.github/actions/setup-rust-cache
+        with:
+          target: x86_64-unknown-linux-gnu
+          prefix-key: v1-rust-gpui
+          save-cache: "false"
+          workspaces: apps/desktop-gpui -> target
+      - name: Run setup
+        run: node scripts/setup.js
+        env:
+          RUST_TARGET_TRIPLE: x86_64-unknown-linux-gnu
+      - name: Prepare GPUI dependency
+        run: |
+          node scripts/sync-desktop-versions.mjs
+          ./scripts/prepare-gpui-dependency.sh
+      - name: Build
+        run: |
+          set -euo pipefail
+          cargo +1.95.0 build --manifest-path apps/desktop-gpui/Cargo.toml --locked --bin cap-gpui
+          cargo +1.95.0 test --manifest-path apps/desktop-gpui/Cargo.toml --locked --bin cap-gpui --no-run --message-format=json \
+            | python3 -c 'import json, sys
+          for line in sys.stdin:
+              m = json.loads(line)
+              if m.get("reason") == "compiler-artifact" and m.get("executable") and m["target"]["name"] == "cap-gpui" and m["profile"]["test"]:
+                  print(m["executable"])' > "$RUNNER_TEMP/test-binary"
+          mkdir -p "$RUNNER_TEMP/build/libs"
+          cp apps/desktop-gpui/target/debug/cap-gpui "$RUNNER_TEMP/build/cap-gpui"
+          cp "$(cat "$RUNNER_TEMP/test-binary")" "$RUNNER_TEMP/build/real-app-tests"
+          cp -a target/native-deps/lib/. "$RUNNER_TEMP/build/libs/"
+          strip --strip-debug "$RUNNER_TEMP"/build/cap-gpui "$RUNNER_TEMP/build/real-app-tests"
+          sha256sum "$RUNNER_TEMP"/build/cap-gpui
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lss-linux-${{ matrix.ref }}
+          path: ${{ runner.temp }}/build
+          retention-days: 1
+
+  linux:
+    name: Linux real app (${{ matrix.ref }})
+    needs: linux-build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [head]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref == 'head' && env.HEAD_SHA || env.BASE_SHA }}
+      - uses: actions/checkout@v4
+        with:
+          path: lss
+          sparse-checkout: .github/lss
+      - uses: actions/download-artifact@v4
+        with:
+          name: lss-linux-${{ matrix.ref }}
+          path: ${{ runner.temp }}/build
+      - uses: ./.github/actions/install-desktop-deps
+      - name: Display, audio and stimulus tools
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          chmod +x "$RUNNER_TEMP"/build/cap-gpui "$RUNNER_TEMP/build/real-app-tests"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb x11-utils xdotool dbus openbox \
+            mesa-vulkan-drivers libvulkan1 ffmpeg pulseaudio pulseaudio-utils libasound2-plugins >/dev/null
+      - name: Small ext4 volume
+        run: |
+          set -euo pipefail
+          truncate -s 6G "$RUNNER_TEMP/capsmall.img"
+          mkfs.ext4 -q -m 0 "$RUNNER_TEMP/capsmall.img"
+          sudo mkdir -p /mnt/capsmall
+          sudo mount -o loop "$RUNNER_TEMP/capsmall.img" /mnt/capsmall
+          sudo chown "$USER" /mnt/capsmall
+          mount | grep " on /mnt/capsmall "
+          df -k /mnt/capsmall
+      - name: Journeys
+        env:
+          REF: ${{ matrix.ref }}
+        run: |
+          set -uo pipefail
+          pulse_dir=$(mktemp -d)
+          pulseaudio -n --daemonize=yes --exit-idle-time=-1 \
+            -L "module-native-protocol-unix socket=$pulse_dir/native auth-anonymous=1" \
+            -L "module-null-sink sink_name=cap_output" -L "module-always-sink"
+          export PULSE_SERVER="unix:$pulse_dir/native"
+          for _ in $(seq 40); do pactl info >/dev/null 2>&1 && break; sleep 0.25; done
+          pactl set-default-sink cap_output
+          pactl set-default-source cap_output.monitor
+          Xvfb :78 -screen 0 1920x1080x24 -noreset >/dev/null 2>&1 &
+          export DISPLAY=:78
+          sleep 1
+          openbox >/dev/null 2>&1 &
+          sleep 1
+          unset WAYLAND_DISPLAY
+          export XDG_SESSION_TYPE=x11
+          export SDL_AUDIODRIVER=pulseaudio
+          export LD_LIBRARY_PATH="$RUNNER_TEMP/build/libs"
+          app="$RUNNER_TEMP/build/cap-gpui"
+          tests="$RUNNER_TEMP/build/real-app-tests"
+          out="$RUNNER_TEMP/realapp/$REF"
+          mkdir -p "$out"
+          export PROOF_TARGET_ENV='{"CAP_GPUI_AUTO_OVERLAY":"window","CAP_GPUI_AUTO_WINDOW":"capnoise"}'
+          export PROOF_STIMULUS='["ffplay","-loglevel","error","-f","lavfi","-i","color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u","-x","1920","-y","1080","-left","0","-top","0","-noborder","-an","-window_title","capnoise"]'
+          drive() { dbus-run-session -- python3 lss/.github/lss/drive.py "$@" --app "$app" --volume /mnt/capsmall 2>&1 | tee -a "$out/drive.log"; }
+          for step in floor instant; do
+            echo "::group::$step"
+            case "$step" in
+              floor) drive save --tag floor --out "$out/floor" --start-free-mib 2300 ;;
+              instant)
+                drive fill --out "$out/instant" --start-free-mib 2300
+                rm -f "$out/instant-done"
+                python3 lss/.github/lss/drive.py watch --app "$app" --volume /mnt/capsmall --out "$out/instant" --until-file "$out/instant-done" > "$out/instant/watch.log" 2>&1 &
+                ffplay -loglevel error -f lavfi -i "color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u" -x 1920 -y 1080 -left 0 -top 0 -noborder -an -window_title capnoise > /dev/null 2>&1 &
+                stim=$!
+                sleep 4
+                CAP_GPUI_REAL_APP_BIN="$app" CAP_GPUI_REAL_APP_ARTIFACTS="$out/instant/sandboxes" PROOF_RECORDINGS=/mnt/capsmall/recordings \
+                  dbus-run-session -- "$tests" low_storage_instant_on_a_small_volume --ignored --nocapture --test-threads=1 \
+                  > "$out/instant/test.log" 2>&1
+                echo "instant test exit $?"
+                kill $stim || true
+                touch "$out/instant-done"
+                sleep 4
+                grep -E "INSTANT_|test result|panicked" "$out/instant/test.log" | cut -c1-4000
+                drive unfill --out "$out/instant"
+                ;;
+            esac
+            echo "::endgroup::"
+          done
+          df -k /mnt/capsmall
+      - name: Publish results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash lss/.github/lss/publish.sh linux-${{ matrix.ref }}
+
+  windows-build:
+    name: Build Windows (${{ matrix.ref }})
+    runs-on: blacksmith-8vcpu-windows-2025
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [head]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref == 'head' && env.HEAD_SHA || env.BASE_SHA }}
+      - uses: actions/checkout@v4
+        with:
+          path: lss
+          sparse-checkout: .github/lss
+      - name: Which code
+        shell: bash
+        run: git log -1 --format='%H %s' && cat lss/.github/lss/instant_case.rs >> apps/desktop-gpui/src/upload/real_app_tests.rs
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: x86_64-pc-windows-msvc
+      - uses: ./.github/actions/setup-rust-cache
+        with:
+          target: x86_64-pc-windows-msvc
+          prefix-key: v1-rust-gpui
+          save-cache: "false"
+          workspaces: apps/desktop-gpui -> target
+      - name: Run setup
+        shell: bash
+        run: node scripts/setup.js
+        env:
+          RUST_TARGET_TRIPLE: x86_64-pc-windows-msvc
+      - name: Prepare GPUI dependency
+        shell: bash
+        run: |
+          node scripts/sync-desktop-versions.mjs
+          ./scripts/prepare-gpui-dependency.sh
+      - name: Build and stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          cargo +1.95.0 build --manifest-path apps/desktop-gpui/Cargo.toml --locked --target x86_64-pc-windows-msvc --bin cap-gpui
+          cargo +1.95.0 test --manifest-path apps/desktop-gpui/Cargo.toml --locked --target x86_64-pc-windows-msvc --bin cap-gpui --no-run --message-format=json \
+            | python -c 'import json, sys
+          for line in sys.stdin:
+              m = json.loads(line)
+              if m.get("reason") == "compiler-artifact" and m.get("executable") and m["target"]["name"] == "cap-gpui" and m["profile"]["test"]:
+                  print(m["executable"])' > test-binary.txt
+          test -s test-binary.txt
+          stage="$RUNNER_TEMP/stage"
+          mkdir -p "$stage/gpui-windows-shaders"
+          cp apps/desktop-gpui/target/x86_64-pc-windows-msvc/debug/cap-gpui.exe "$stage/"
+          cp "$(cat test-binary.txt)" "$stage/real-app-tests.exe"
+          zed="$(cd ../zed-cap && pwd -W)"
+          cp ../zed-cap/crates/gpui_windows/src/*.hlsl "$stage/gpui-windows-shaders/"
+          printf '%s' "$GITHUB_WORKSPACE" > "$stage/build-workspace.txt"
+          printf '%s' "$zed" > "$stage/build-zed.txt"
+          sha256sum "$stage"/*.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lss-windows-${{ matrix.ref }}
+          path: ${{ runner.temp }}/stage
+          retention-days: 1
+
+  windows:
+    name: Windows real app (${{ matrix.ref }})
+    needs: windows-build
+    runs-on: windows-2022
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [head]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref == 'head' && env.HEAD_SHA || env.BASE_SHA }}
+      - uses: actions/checkout@v4
+        with:
+          path: lss
+          sparse-checkout: .github/lss
+      - uses: actions/download-artifact@v4
+        with:
+          name: lss-windows-${{ matrix.ref }}
+          path: ${{ runner.temp }}/app
+      - name: Put the build's source files back at its paths
+        shell: pwsh
+        run: |
+          $app = "$env:RUNNER_TEMP\app"
+          $debug = "$env:GITHUB_WORKSPACE\apps\desktop-gpui\target\x86_64-pc-windows-msvc\debug"
+          New-Item -ItemType Directory -Force $debug | Out-Null
+          Copy-Item "$app\*.exe" $debug
+          $workspace = (Get-Content "$app\build-workspace.txt" -Raw).Trim()
+          if ($workspace -ne $env:GITHUB_WORKSPACE) {
+            New-Item -ItemType Directory -Force (Split-Path $workspace) | Out-Null
+            cmd /c mklink /J "$workspace" "$env:GITHUB_WORKSPACE"
+            if ($LASTEXITCODE -ne 0) { throw "mklink failed" }
+          }
+          $shaders = Join-Path (Get-Content "$app\build-zed.txt" -Raw).Trim() "crates\gpui_windows\src"
+          New-Item -ItemType Directory -Force $shaders | Out-Null
+          Copy-Item "$app\gpui-windows-shaders\*.hlsl" $shaders
+      - name: Run setup
+        shell: bash
+        run: node scripts/setup.js
+        env:
+          RUST_TARGET_TRIPLE: x86_64-pc-windows-msvc
+      - name: Small NTFS volume and stimulus tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          vhd="$(cygpath -w "$RUNNER_TEMP")\\capsmall.vhdx"
+          printf 'create vdisk file="%s" maximum=6144 type=expandable\nselect vdisk file="%s"\nattach vdisk\ncreate partition primary\nformat fs=ntfs quick label=capsmall\nassign letter=S\n' "$vhd" "$vhd" > dp.txt
+          MSYS_NO_PATHCONV=1 diskpart /s dp.txt
+          df -k /s || true
+          curl -sSL -o ff.zip https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip
+          mkdir -p "$RUNNER_TEMP/ff" && unzip -q ff.zip -d "$RUNNER_TEMP/ff"
+          echo "$(cygpath -w "$(ls -d "$RUNNER_TEMP"/ff/*/bin)")" >> "$GITHUB_PATH"
+      - name: Journeys
+        shell: bash
+        env:
+          REF: ${{ matrix.ref }}
+        run: |
+          set -uo pipefail
+          export PATH="$(cygpath "$GITHUB_WORKSPACE/target/debug"):$PATH"
+          app="$(cygpath -w "$GITHUB_WORKSPACE/apps/desktop-gpui/target/x86_64-pc-windows-msvc/debug/cap-gpui.exe")"
+          tests="$GITHUB_WORKSPACE/apps/desktop-gpui/target/x86_64-pc-windows-msvc/debug/real-app-tests.exe"
+          out="$(cygpath -w "$RUNNER_TEMP")\\realapp\\$REF"
+          mkdir -p "$out"
+          read w h < <(powershell -NoProfile -Command 'Add-Type -AssemblyName System.Windows.Forms; $b=[System.Windows.Forms.Screen]::PrimaryScreen.Bounds; "$($b.Width) $($b.Height)"' | tr -d '\r')
+          echo "display $w x $h"
+          export PROOF_STIMULUS="[\"ffplay\",\"-loglevel\",\"error\",\"-f\",\"lavfi\",\"-i\",\"color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u\",\"-x\",\"$w\",\"-y\",\"$h\",\"-left\",\"0\",\"-top\",\"0\",\"-noborder\",\"-an\",\"-window_title\",\"capnoise\"]"
+          drive() { python lss/.github/lss/drive.py "$@" --app "$app" --volume 'S:\' 2>&1 | tee -a "$out/drive.log"; }
+          for step in floor instant; do
+            echo "::group::$step"
+            case "$step" in
+              floor) drive save --tag floor --out "$out\\floor" --start-free-mib 2300 ;;
+              instant)
+                drive fill --out "$out\\instant" --start-free-mib 2300
+                rm -f "$out\\instant-done"
+                python lss/.github/lss/drive.py watch --app "$app" --volume 'S:\' --out "$out\\instant" --until-file "$out\\instant-done" > "$out/instant/watch.log" 2>&1 &
+                ffplay -loglevel error -f lavfi -i "color=c=gray:s=960x540:r=30,noise=alls=100:allf=t+u" -x "$w" -y "$h" -left 0 -top 0 -noborder -an -window_title capnoise > /dev/null 2>&1 &
+                stim=$!
+                sleep 4
+                CAP_GPUI_REAL_APP_BIN="$app" CAP_GPUI_REAL_APP_ARTIFACTS="$out\\instant\\sandboxes" PROOF_RECORDINGS='S:\recordings' \
+                  "$tests" low_storage_instant_on_a_small_volume --ignored --nocapture --test-threads=1 \
+                  > "$out/instant/test.log" 2>&1
+                echo "instant test exit $?"
+                kill $stim || true
+                taskkill //F //IM ffplay.exe || true
+                touch "$out\\instant-done"
+                sleep 4
+                grep -E "INSTANT_|test result|panicked" "$out/instant/test.log" | cut -c1-6000
+                drive unfill --out "$out\\instant"
+                ;;
+            esac
+            echo "::endgroup::"
+          done
+      - name: Publish results
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash lss/.github/lss/publish.sh windows-${{ matrix.ref }}
+

@@ -1,0 +1,16 @@
+--- a/crates/recording/src/recovery.rs
++++ b/crates/recording/src/recovery.rs
+@@ -2694,6 +2694,13 @@
+                 })
+             });
+             let seek = probe_video_seek_points(path, EXPORT_SEEK_PROBE_SAMPLE_COUNT);
++            let seek = match std::env::var("CAP_LSF_FORCE_SEEK_FAIL") {
++                Ok(label) if label == "all" || path.to_string_lossy().contains(label.as_str()) => {
++                    tracing::warn!(path = %path.display(), "scratch hook: forcing a seek validation failure");
++                    Err("forced by the scratch hook".to_string())
++                }
++                _ => seek,
++            };
+             let track = track.map(|handle| {
+                 handle.join().unwrap_or_else(|_| {
+                     Err(RecoveryError::Validation(format!(
