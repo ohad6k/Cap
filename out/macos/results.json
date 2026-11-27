@@ -1,0 +1,3508 @@
+{
+  "os": "Darwin",
+  "flows": {
+    "startup": {
+      "v062": [
+        {
+          "round": 0,
+          "first_window_s": 1.365,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-light-v062.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.7,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 83.2,
+            "rss_peak_mb": 83.2,
+            "rss_end_mb": 83.2
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:00.621180Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:00.738490Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:01.789840Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:01.790921Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:01.791000Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:01.791014Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:01.791024Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:01.793478Z  INFO cap_gpui: main window opened number=31",
+            "2026-11-27T11:09:01.889924Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:02.418693Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:02.744552Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:05.106230Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=91.77516700000001 software=false",
+            "2026-11-27T11:09:06.650611Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=223.55983400000002 renderer_ms=Some(1544.263666)"
+          ]
+        },
+        {
+          "round": 1,
+          "first_window_s": 0.351,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-dark-v062.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 85.4,
+            "rss_peak_mb": 85.5,
+            "rss_end_mb": 85.4
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:50.345747Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:50.471261Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:50.555179Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:50.555759Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:50.555936Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:50.555961Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:50.555974Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:50.564166Z  INFO cap_gpui: main window opened number=55",
+            "2026-11-27T11:09:50.632170Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:50.841472Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:51.137616Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:53.624448Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=36.285375 software=false",
+            "2026-11-27T11:09:53.787162Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=28.285666000000003 renderer_ms=Some(162.58825)"
+          ]
+        },
+        {
+          "round": 2,
+          "first_window_s": 0.332,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 85.6,
+            "rss_peak_mb": 85.6,
+            "rss_end_mb": 85.6
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:00.118018Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:00.237805Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:00.307527Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:00.308374Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:00.308450Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:00.308464Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:00.308474Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:00.310737Z  INFO cap_gpui: main window opened number=59",
+            "2026-11-27T11:10:00.364784Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:00.535028Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:00.826666Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:03.362752Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=30.733166999999998 software=false",
+            "2026-11-27T11:10:03.518489Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=22.664459 renderer_ms=Some(155.643125)"
+          ]
+        },
+        {
+          "round": 3,
+          "first_window_s": 0.335,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.1,
+            "cpu_p95_pct": 0.1,
+            "rss_mean_mb": 84.6,
+            "rss_peak_mb": 84.6,
+            "rss_end_mb": 84.5
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:46.477032Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:46.583224Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:46.646212Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:46.646758Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:46.646819Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:46.646834Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:46.646842Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:46.648816Z  INFO cap_gpui: main window opened number=79",
+            "2026-11-27T11:10:46.710508Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:46.864755Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:47.156372Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:49.697351Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=29.339042 software=false",
+            "2026-11-27T11:10:49.859903Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=19.042792 renderer_ms=Some(162.407916)"
+          ]
+        },
+        {
+          "round": 4,
+          "first_window_s": 0.26,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 84.9,
+            "rss_peak_mb": 84.9,
+            "rss_end_mb": 84.9
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:55.832788Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:55.897172Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:55.949854Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:55.957536Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:55.957572Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:55.957583Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:55.957590Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:55.959594Z  INFO cap_gpui: main window opened number=84",
+            "2026-11-27T11:10:56.016717Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:56.128592Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:56.398587Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:59.003506Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=28.290291 software=false",
+            "2026-11-27T11:10:59.141332Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=21.018334 renderer_ms=Some(137.71725)"
+          ]
+        }
+      ],
+      "base": [
+        {
+          "round": 0,
+          "first_window_s": 0.294,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-light-base.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 86.8,
+            "rss_peak_mb": 86.8,
+            "rss_end_mb": 86.8
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:11.468043Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:11.549547Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:11.616179Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:11.616838Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:11.616899Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:11.616913Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:11.616943Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:11.620042Z  INFO cap_gpui: main window opened number=37",
+            "2026-11-27T11:09:11.672112Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:11.783527Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:12.058815Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:14.671897Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=37.688792 software=false",
+            "2026-11-27T11:09:15.078739Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=19.210167 renderer_ms=Some(406.711375)"
+          ]
+        },
+        {
+          "round": 1,
+          "first_window_s": 0.348,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-dark-base.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 87.0,
+            "rss_peak_mb": 87.0,
+            "rss_end_mb": 87.0
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:40.684574Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:40.784166Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:40.855900Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:40.856535Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:40.856637Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:40.856655Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:40.856668Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:40.858865Z  INFO cap_gpui: main window opened number=51",
+            "2026-11-27T11:09:40.927349Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:41.072330Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:41.359802Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:43.893748Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=22.693875 software=false",
+            "2026-11-27T11:09:44.011590Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=15.768457999999999 renderer_ms=Some(117.757667)"
+          ]
+        },
+        {
+          "round": 2,
+          "first_window_s": 0.329,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 86.4,
+            "rss_peak_mb": 86.4,
+            "rss_end_mb": 86.4
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:09.496721Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:09.600317Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:09.668568Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:09.669301Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:09.669368Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:09.669384Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:09.669395Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:09.671629Z  INFO cap_gpui: main window opened number=63",
+            "2026-11-27T11:10:09.730590Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:09.908162Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:10.207140Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:12.715744Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=24.695792 software=false",
+            "2026-11-27T11:10:12.869538Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=21.616625 renderer_ms=Some(153.682458)"
+          ]
+        },
+        {
+          "round": 3,
+          "first_window_s": 0.184,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 86.5,
+            "rss_peak_mb": 86.5,
+            "rss_end_mb": 86.5
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:37.218208Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:37.267418Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:37.303354Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:37.303602Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:37.303626Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:37.303634Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:37.303640Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:37.304632Z  INFO cap_gpui: main window opened number=75",
+            "2026-11-27T11:10:37.334518Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:37.429222Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:37.710608Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:40.403109Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=53.879042000000005 software=false",
+            "2026-11-27T11:10:40.681363Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=43.836583 renderer_ms=Some(278.043958)"
+          ]
+        },
+        {
+          "round": 4,
+          "first_window_s": 0.222,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 86.2,
+            "rss_peak_mb": 86.2,
+            "rss_end_mb": 86.2
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:11:05.130081Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:11:05.201239Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:11:05.253560Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:11:05.253947Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:11:05.253996Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:11:05.254009Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:11:05.254024Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:11:05.260356Z  INFO cap_gpui: main window opened number=88",
+            "2026-11-27T11:11:05.303323Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:11:05.425409Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:11:05.700963Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:11:08.309882Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=33.560249999999996 software=false",
+            "2026-11-27T11:11:08.483892Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=21.795458 renderer_ms=Some(173.87199999999999)"
+          ]
+        }
+      ],
+      "head": [
+        {
+          "round": 0,
+          "first_window_s": 0.389,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-light-head.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 90.0,
+            "rss_peak_mb": 90.0,
+            "rss_end_mb": 89.9
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:21.148493Z  INFO cap_gpui::startup: Cap starting version=\"0.6.3\" pid=2891 executable=/Users/runner/_work/_temp/apps/head/bin/cap-gpui",
+            "2026-11-27T11:09:21.152394Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:21.254881Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:21.349231Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:21.350314Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:21.350395Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:21.350411Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:21.350423Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:21.352854Z  INFO cap_gpui: main window opened number=43",
+            "2026-11-27T11:09:21.431144Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:21.613187Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:21.910834Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:24.407695Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=34.339166 software=false",
+            "2026-11-27T11:09:25.138560Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=23.859666 renderer_ms=Some(730.682166)"
+          ]
+        },
+        {
+          "round": 1,
+          "first_window_s": 0.217,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "shot": "shots/main-dark-head.png",
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 89.4,
+            "rss_peak_mb": 89.4,
+            "rss_end_mb": 89.4
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:09:31.006418Z  INFO cap_gpui::startup: Cap starting version=\"0.6.3\" pid=2906 executable=/Users/runner/_work/_temp/apps/head/bin/cap-gpui",
+            "2026-11-27T11:09:31.007480Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:09:31.062698Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:09:31.108623Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:09:31.108970Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:09:31.109003Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:09:31.109013Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:09:31.109020Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:09:31.111882Z  INFO cap_gpui: main window opened number=47",
+            "2026-11-27T11:09:31.153464Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:09:31.244002Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:09:31.516517Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:09:34.144256Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=18.375249999999998 software=false",
+            "2026-11-27T11:09:34.348761Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=16.88675 renderer_ms=Some(204.43112499999998)"
+          ]
+        },
+        {
+          "round": 2,
+          "first_window_s": 0.18,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 89.6,
+            "rss_peak_mb": 89.6,
+            "rss_end_mb": 89.5
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:18.836028Z  INFO cap_gpui::startup: Cap starting version=\"0.6.3\" pid=2962 executable=/Users/runner/_work/_temp/apps/head/bin/cap-gpui",
+            "2026-11-27T11:10:18.836917Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:18.884054Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:18.921160Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:18.921440Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:18.921466Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:18.921474Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:18.921530Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:18.922843Z  INFO cap_gpui: main window opened number=67",
+            "2026-11-27T11:10:18.952996Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:19.026958Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:19.299706Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:21.956499Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=17.244875 software=false",
+            "2026-11-27T11:10:22.082823Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=18.015583000000003 renderer_ms=Some(126.249458)"
+          ]
+        },
+        {
+          "round": 3,
+          "first_window_s": 0.125,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 90.1,
+            "rss_peak_mb": 90.1,
+            "rss_end_mb": 90.0
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:10:28.059421Z  INFO cap_gpui::startup: Cap starting version=\"0.6.3\" pid=2970 executable=/Users/runner/_work/_temp/apps/head/bin/cap-gpui",
+            "2026-11-27T11:10:28.060117Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:10:28.093800Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:10:28.116075Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:10:28.116284Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:10:28.116303Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:10:28.116311Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:10:28.116315Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:10:28.116982Z  INFO cap_gpui: main window opened number=71",
+            "2026-11-27T11:10:28.137639Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:10:28.190837Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:10:28.465616Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:10:31.139245Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=11.349124999999999 software=false",
+            "2026-11-27T11:10:31.261450Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=7.789583 renderer_ms=Some(122.161125)"
+          ]
+        },
+        {
+          "round": 4,
+          "first_window_s": 0.195,
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "idle": {
+            "samples": 4,
+            "cpu_mean_pct": 0.0,
+            "cpu_p95_pct": 0.0,
+            "rss_mean_mb": 90.1,
+            "rss_peak_mb": 90.2,
+            "rss_end_mb": 90.1
+          },
+          "alive": true,
+          "log": [
+            "2026-11-27T11:11:14.380202Z  INFO cap_gpui::startup: Cap starting version=\"0.6.3\" pid=3021 executable=/Users/runner/_work/_temp/apps/head/bin/cap-gpui",
+            "2026-11-27T11:11:14.381505Z  INFO cap_gpui::platform::macos_exception_guard: guarded the Touch Bar finder's observation teardown",
+            "2026-11-27T11:11:14.441655Z  INFO cap_gpui::platform::mac: dock icon set from_installed_app=false",
+            "2026-11-27T11:11:14.483790Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:11:14.484163Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIWindow",
+            "2026-11-27T11:11:14.484228Z  INFO cap_gpui::platform::macos_occlusion: installed macOS occlusion shim name=GPUIPanel",
+            "2026-11-27T11:11:14.484240Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIWindow",
+            "2026-11-27T11:11:14.484249Z  INFO cap_gpui::platform::mac: installed frame-constraint shim on GPUIPanel",
+            "2026-11-27T11:11:14.485488Z  INFO cap_gpui: main window opened number=93",
+            "2026-11-27T11:11:14.525073Z  INFO cap_gpui: installed main window material kind=Vibrancy",
+            "2026-11-27T11:11:14.628856Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=1 displays=1 windows=0",
+            "2026-11-27T11:11:14.909594Z  INFO cap_gpui::platform::mac: kept the main window's borderless style mask mask=32777",
+            "2026-11-27T11:11:17.520541Z  INFO cap_gpui::app_windows: shared wgpu device ready elapsed_ms=21.344125 software=false",
+            "2026-11-27T11:11:17.761019Z  INFO cap_gpui::app_windows: launch render warmup finished fonts_ms=14.565167 renderer_ms=Some(240.38520799999998)"
+          ]
+        }
+      ]
+    },
+    "instant": {
+      "v062": [
+        {
+          "started": true,
+          "shot_recording": "shots/instant-recording-v062.png",
+          "recording_resources": {
+            "samples": 50,
+            "cpu_mean_pct": 1.3,
+            "cpu_p95_pct": 1.7,
+            "rss_mean_mb": 104.4,
+            "rss_peak_mb": 104.7,
+            "rss_end_mb": 104.7
+          },
+          "stop_seen": true,
+          "verified": true,
+          "stop_to_verified_s": 0.51,
+          "shot_after": "shots/instant-after-v062.png",
+          "main_window": [],
+          "log_errors": [],
+          "server": {
+            "created": [
+              "verifyvideo0001"
+            ],
+            "confirmed": 1,
+            "deleted": [],
+            "objects": 28
+          },
+          "uploaded_media": {
+            "verifyvideo0001/segments/audio/(joined)": {
+              "duration": 59.55325,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.553250"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "verifyvideo0001/segments/video/(joined)": {
+              "duration": 59.531889,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.531889"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "local_media": {
+            "content/output.mp4": {
+              "duration": 59.541,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.515222",
+                  "nb_frames": "57"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.541000",
+                  "nb_frames": "2792"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/audio/(joined)": {
+              "duration": 59.55325,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.553250"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/display/(joined)": {
+              "duration": 59.531889,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.531889"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ],
+      "base": [
+        {
+          "started": true,
+          "shot_recording": "shots/instant-recording-base.png",
+          "recording_resources": {
+            "samples": 50,
+            "cpu_mean_pct": 2.6,
+            "cpu_p95_pct": 2.8,
+            "rss_mean_mb": 107.0,
+            "rss_peak_mb": 107.3,
+            "rss_end_mb": 107.3
+          },
+          "stop_seen": true,
+          "verified": true,
+          "stop_to_verified_s": 0.52,
+          "shot_after": "shots/instant-after-base.png",
+          "main_window": [
+            "2026-11-27T11:13:38.421534Z  INFO cap_gpui::main_window: auto-record main window while recording visible=false minimized=false",
+            "2026-11-27T11:13:40.894749Z  INFO cap_gpui::main_window: auto-record main window after the recording visible=false minimized=false"
+          ],
+          "log_errors": [],
+          "server": {
+            "created": [
+              "verifyvideo0001"
+            ],
+            "confirmed": 1,
+            "deleted": [],
+            "objects": 28
+          },
+          "uploaded_media": {
+            "verifyvideo0001/segments/audio/(joined)": {
+              "duration": 59.480229,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.480229"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "verifyvideo0001/segments/video/(joined)": {
+              "duration": 59.458856,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.458856"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x157607260] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 396 >= 396"
+                ]
+              }
+            }
+          },
+          "local_media": {
+            "content/output.mp4": {
+              "duration": 59.575522,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.575522",
+                  "nb_frames": "34"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.477000",
+                  "nb_frames": "2789"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x159607930] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 396 >= 396"
+                ]
+              }
+            },
+            "content/audio/(joined)": {
+              "duration": 59.480229,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.480229"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/display/(joined)": {
+              "duration": 59.458856,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.458856"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x11f607260] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 396 >= 396"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "head": [
+        {
+          "started": true,
+          "shot_recording": "shots/instant-recording-head.png",
+          "recording_resources": {
+            "samples": 49,
+            "cpu_mean_pct": 2.0,
+            "cpu_p95_pct": 2.3,
+            "rss_mean_mb": 113.4,
+            "rss_peak_mb": 113.8,
+            "rss_end_mb": 113.8
+          },
+          "stop_seen": true,
+          "verified": true,
+          "stop_to_verified_s": 0.78,
+          "shot_after": "shots/instant-after-head.png",
+          "main_window": [
+            "2026-11-27T11:14:48.441287Z  INFO cap_gpui::main_window: auto-record main window while recording visible=false minimized=false",
+            "2026-11-27T11:14:51.006770Z  INFO cap_gpui::main_window: auto-record main window after the recording visible=false minimized=false"
+          ],
+          "log_errors": [],
+          "server": {
+            "created": [
+              "verifyvideo0001"
+            ],
+            "confirmed": 1,
+            "deleted": [],
+            "objects": 29
+          },
+          "uploaded_media": {
+            "verifyvideo0001/segments/audio/(joined)": {
+              "duration": 59.267271,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.267271"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "verifyvideo0001/segments/video/(joined)": {
+              "duration": 59.246489,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.246489"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "local_media": {
+            "content/output.mp4": {
+              "duration": 59.264,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.246489",
+                  "nb_frames": "49"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.264000",
+                  "nb_frames": "2779"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/audio/(joined)": {
+              "duration": 59.267271,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "59.267271"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/display/(joined)": {
+              "duration": 59.246489,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "59.246489"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "studio": {
+      "v062": [
+        {
+          "wall_s": 30,
+          "paused_s": 10,
+          "started": true,
+          "shot_recording": "shots/studio-recording-v062.png",
+          "recording_resources": {
+            "samples": 24,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 2.4,
+            "rss_mean_mb": 107.4,
+            "rss_peak_mb": 107.9,
+            "rss_end_mb": 107.9
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.47,
+          "shot_after": "shots/studio-after-v062.png",
+          "windows_after": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "log_errors": [],
+          "project": "/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/studio-v062/recordings/Apple Virtual (Display) 2026-11-27 11.14 AM.cap",
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 9.329167,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "9.329167",
+                  "nb_frames": "26"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x140704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1 >= 1",
+                  "    Last message repeated 8 times",
+                  "[null @ 0x140704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 26 >= 26"
+                ]
+              }
+            },
+            "content/segments/segment-1/display.mp4": {
+              "duration": 10.0505,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "10.050500",
+                  "nb_frames": "8"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 9.386667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "9.386667",
+                  "nb_frames": "440"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-1/audio-input.m4a": {
+              "duration": 10.112,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "10.112000",
+                  "nb_frames": "474"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ],
+      "base": [
+        {
+          "wall_s": 30,
+          "paused_s": 10,
+          "started": true,
+          "shot_recording": "shots/studio-recording-base.png",
+          "recording_resources": {
+            "samples": 24,
+            "cpu_mean_pct": 1.7,
+            "cpu_p95_pct": 2.4,
+            "rss_mean_mb": 108.5,
+            "rss_peak_mb": 109.3,
+            "rss_end_mb": 109.3
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.47,
+          "shot_after": "shots/studio-after-base.png",
+          "windows_after": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ],
+          "log_errors": [],
+          "project": "/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/studio-base/recordings/Apple Virtual (Display) 2026-11-27 11.15 AM.cap",
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 9.586911,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "9.586911",
+                  "nb_frames": "45"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x126607900] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1 >= 1",
+                  "    Last message repeated 6 times",
+                  "[null @ 0x126607900] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 2 >= 2",
+                  "    Last message repeated 8 times",
+                  "[null @ 0x126607900] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 3 >= 3"
+                ]
+              }
+            },
+            "content/segments/segment-1/display.mp4": {
+              "duration": 10.067489,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "10.067489",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 9.621333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "9.621333",
+                  "nb_frames": "451"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-1/audio-input.m4a": {
+              "duration": 10.176,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "10.176000",
+                  "nb_frames": "477"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ],
+      "head": [
+        {
+          "wall_s": 30,
+          "paused_s": 10,
+          "started": true,
+          "shot_recording": "shots/studio-recording-head.png",
+          "recording_resources": {
+            "samples": 24,
+            "cpu_mean_pct": 1.8,
+            "cpu_p95_pct": 2.7,
+            "rss_mean_mb": 114.1,
+            "rss_peak_mb": 115.3,
+            "rss_end_mb": 115.3
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.32,
+          "shot_after": "shots/studio-after-head.png",
+          "windows_after": [
+            [
+              12.0,
+              929.0,
+              284.0,
+              174.0,
+              " layer=6"
+            ]
+          ],
+          "log_errors": [],
+          "project": "/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/studio-head/recordings/Apple Virtual (Display) 2026-11-27 11.16 AM.cap",
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 9.2887,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "9.288700",
+                  "nb_frames": "45"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x150704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 3 >= 3",
+                  "    Last message repeated 5 times",
+                  "[null @ 0x150704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 4 >= 4",
+                  "    Last message repeated 8 times",
+                  "[null @ 0x150704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 5 >= 5"
+                ]
+              }
+            },
+            "content/segments/segment-1/display.mp4": {
+              "duration": 10.187133,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "10.187133",
+                  "nb_frames": "8"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x125607100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 35 >= 35"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 9.344,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "9.344000",
+                  "nb_frames": "438"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-1/audio-input.m4a": {
+              "duration": 10.197333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "10.197333",
+                  "nb_frames": "478"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "export": {
+      "v062": [
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.30022920800001884,
+          "shot_editor": "shots/editor-light-v062.png",
+          "export_s": 1.42,
+          "playback_log": [
+            "2026-11-27T11:16:56.842148Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:16:56.842263Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:16:58.851684Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.2\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:00.852399Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.0\" total_rendered=237 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=236 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:01.848730Z  INFO cap_gpui::editor_window: playback fps=59.1 frames=296 dropped=0 (rendered=296 rendered_fps=59.1 paints=277 convert_avg=0us over 5.01s painted_frames=277 paint_submitted_fps=55.3)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:16:54.453756Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3205 started=2026-11-27T11:14:54.649Z version=0.6.2"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.4,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.400000",
+                  "nb_frames": "582"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.380000",
+                  "nb_frames": "911"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 0
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.3078074160000597,
+          "export_s": 1.29,
+          "playback_log": [
+            "2026-11-27T11:17:48.884525Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:48.884637Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:17:50.889007Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.4\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:52.902586Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.1\" total_rendered=238 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=237 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:53.896302Z  INFO cap_gpui::editor_window: playback fps=59.3 frames=297 dropped=0 (rendered=297 rendered_fps=59.3 paints=268 convert_avg=0us over 5.01s painted_frames=268 paint_submitted_fps=53.5)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:17:46.519651Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3275 started=2026-11-27T11:16:54.454Z version=0.6.2"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.4,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.400000",
+                  "nb_frames": "582"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.380000",
+                  "nb_frames": "911"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 1
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.31254187499996533,
+          "export_s": 1.31,
+          "playback_log": [
+            "2026-11-27T11:17:58.358832Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:58.358944Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:18:00.373372Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.6\" total_rendered=118 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=117 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:02.385194Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.1\" total_rendered=239 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=238 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:03.380255Z  INFO cap_gpui::editor_window: playback fps=58.4 frames=293 dropped=0 (rendered=294 rendered_fps=58.6 paints=236 convert_avg=0us over 5.02s painted_frames=236 paint_submitted_fps=47.0)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:17:55.933942Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3343 started=2026-11-27T11:17:46.519Z version=0.6.2"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.4,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.400000",
+                  "nb_frames": "582"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.380000",
+                  "nb_frames": "911"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 2
+        },
+        {
+          "kind": "gif",
+          "editor_window_s": 0.41643150000004425,
+          "export_s": 6.65,
+          "playback_log": [],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:18:27.024090Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3355 started=2026-11-27T11:17:55.934Z version=0.6.2"
+          ],
+          "outputs": {
+            "gif.gif": {
+              "duration": 19.4,
+              "streams": [
+                {
+                  "codec_name": "gif",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.400000",
+                  "nb_frames": "31"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "gif_bytes": 204933
+        }
+      ],
+      "base": [
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.3049692920000098,
+          "shot_editor": "shots/editor-light-base.png",
+          "export_s": 1.3,
+          "playback_log": [
+            "2026-11-27T11:17:06.245018Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:06.245196Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:17:08.248059Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.4\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:10.268170Z  INFO cap_editor::playback: Playback stats effective_fps=\"59.9\" total_rendered=238 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=237 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:11.263252Z  INFO cap_gpui::editor_window: playback fps=58.6 frames=294 dropped=0 (rendered=295 rendered_fps=58.8 paints=264 convert_avg=0us over 5.02s painted_frames=264 paint_submitted_fps=52.6)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:17:03.916653Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3228 started=2026-11-27T11:15:34.603Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.666667,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.666667",
+                  "nb_frames": "590"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.655000",
+                  "nb_frames": "924"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 0
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.3242318750000095,
+          "export_s": 1.43,
+          "playback_log": [
+            "2026-11-27T11:17:39.442900Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:39.442999Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:17:41.464015Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.4\" total_rendered=118 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=117 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:43.471521Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.3\" total_rendered=239 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=238 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:44.446296Z  INFO cap_gpui::editor_window: playback fps=59.0 frames=295 dropped=0 (rendered=295 rendered_fps=59.0 paints=217 convert_avg=0us over 5.00s painted_frames=217 paint_submitted_fps=43.4)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:17:37.011538Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3290 started=2026-11-27T11:17:03.916Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.666667,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.666667",
+                  "nb_frames": "590"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.655000",
+                  "nb_frames": "924"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 1
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.3350407499999619,
+          "export_s": 1.31,
+          "playback_log": [
+            "2026-11-27T11:18:07.902224Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:18:07.902352Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:18:09.913945Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.7\" total_rendered=118 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=117 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:11.932786Z  INFO cap_editor::playback: Playback stats effective_fps=\"59.9\" total_rendered=239 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=238 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:12.916192Z  INFO cap_gpui::editor_window: playback fps=58.8 frames=295 dropped=0 (rendered=295 rendered_fps=58.8 paints=265 convert_avg=0us over 5.01s painted_frames=265 paint_submitted_fps=52.9)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:18:05.444895Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3331 started=2026-11-27T11:17:37.011Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.666667,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.666667",
+                  "nb_frames": "590"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.655000",
+                  "nb_frames": "924"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 2
+        },
+        {
+          "kind": "gif",
+          "editor_window_s": 0.18635129100005088,
+          "export_s": 5.85,
+          "playback_log": [],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:19:19.979794Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3370 started=2026-11-27T11:18:05.444Z version=0.6.3"
+          ],
+          "outputs": {
+            "gif.gif": {
+              "duration": 19.67,
+              "streams": [
+                {
+                  "codec_name": "gif",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.670000",
+                  "nb_frames": "38"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "gif_bytes": 192820
+        }
+      ],
+      "head": [
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.30054629100004604,
+          "shot_editor": "shots/editor-light-head.png",
+          "export_s": 3.38,
+          "playback_log": [
+            "2026-11-27T11:17:15.445748Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:15.445867Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:17:17.449160Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.4\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:19.466373Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.0\" total_rendered=238 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=237 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:20.466426Z  INFO cap_gpui::editor_window: playback fps=59.0 frames=296 dropped=0 (rendered=297 rendered_fps=59.2 paints=294 convert_avg=0us over 5.02s painted_frames=294 paint_submitted_fps=58.6)"
+          ],
+          "hover_log": [
+            "2026-11-27T11:17:14.852225Z  INFO cap_editor::editor_instance: hover analysis finished segment=0 changes=0 elapsed_ms=1207",
+            "2026-11-27T11:17:14.881226Z  INFO cap_editor::editor_instance: hover analysis finished segment=1 changes=0 elapsed_ms=28"
+          ],
+          "log_errors": [
+            "2026-11-27T11:17:13.127608Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3252 started=2026-11-27T11:16:14.670Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.483333,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1728,
+                  "height": 1080,
+                  "start_time": "0.000000",
+                  "duration": "19.483333",
+                  "nb_frames": "1169"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.476000",
+                  "nb_frames": "915"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 0
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.40114124999990963,
+          "export_s": 3.38,
+          "playback_log": [
+            "2026-11-27T11:17:27.438003Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:17:27.438115Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:17:29.444283Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.3\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:31.458848Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.1\" total_rendered=238 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=237 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:17:32.446185Z  INFO cap_gpui::editor_window: playback fps=59.1 frames=296 dropped=0 (rendered=296 rendered_fps=59.1 paints=292 convert_avg=0us over 5.01s painted_frames=292 paint_submitted_fps=58.3)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:17:24.980685Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3304 started=2026-11-27T11:17:13.127Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.483333,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1728,
+                  "height": 1080,
+                  "start_time": "0.000000",
+                  "duration": "19.483333",
+                  "nb_frames": "1169"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.476000",
+                  "nb_frames": "915"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 1
+        },
+        {
+          "kind": "mp4",
+          "editor_window_s": 0.31141345799994724,
+          "export_s": 3.51,
+          "playback_log": [
+            "2026-11-27T11:18:17.346708Z  INFO cap_gpui::app_windows: auto playback focus active=true",
+            "2026-11-27T11:18:17.346803Z  INFO cap_gpui::app_windows: auto playback: playing secs=5.0",
+            "2026-11-27T11:18:19.348155Z  INFO cap_editor::playback: Playback stats effective_fps=\"58.5\" total_rendered=117 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=116 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:21.348642Z  INFO cap_editor::playback: Playback stats effective_fps=\"60.0\" total_rendered=237 total_skipped=0 starved=0 cache_hits=0 prefetch_hits=236 sync_decodes=0 prefetch_buffer=37 prefetch_limit=38",
+            "2026-11-27T11:18:22.362863Z  INFO cap_gpui::editor_window: playback fps=59.2 frames=297 dropped=0 (rendered=297 rendered_fps=59.2 paints=292 convert_avg=0us over 5.02s painted_frames=292 paint_submitted_fps=58.2)"
+          ],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:18:14.923162Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3318 started=2026-11-27T11:17:24.980Z version=0.6.3"
+          ],
+          "outputs": {
+            "mp4.mp4": {
+              "duration": 19.483333,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1728,
+                  "height": 1080,
+                  "start_time": "0.000000",
+                  "duration": "19.483333",
+                  "nb_frames": "1169"
+                },
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000",
+                  "duration": "19.476000",
+                  "nb_frames": "915"
+                }
+              ],
+              "av_start_offset_ms": 0.0,
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          },
+          "round": 2
+        },
+        {
+          "kind": "gif",
+          "editor_window_s": 0.17265504099998452,
+          "export_s": 6.4,
+          "playback_log": [],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:20:11.389109Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3382 started=2026-11-27T11:18:14.923Z version=0.6.3"
+          ],
+          "outputs": {
+            "gif.gif": {
+              "duration": 19.5,
+              "streams": [
+                {
+                  "codec_name": "gif",
+                  "codec_type": "video",
+                  "width": 1152,
+                  "height": 720,
+                  "start_time": "0.000000",
+                  "duration": "19.500000",
+                  "nb_frames": "35"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x148606c60] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 506 >= 506"
+                ]
+              }
+            }
+          },
+          "gif_bytes": 154908
+        },
+        {
+          "kind": "tracks",
+          "editor_window_s": 0.20890187500003776,
+          "export_s": 5.68,
+          "playback_log": [],
+          "hover_log": [],
+          "log_errors": [
+            "2026-11-27T11:20:18.711524Z ERROR cap_gpui::crash_capture: the previous Cap session ended without a clean quit previous=pid=3529 started=2026-11-27T11:20:11.389Z version=0.6.3"
+          ],
+          "outputs": {
+            "Microphone.wav": {
+              "duration": 19.483333,
+              "streams": [
+                {
+                  "codec_name": "pcm_s24le",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "duration": "19.483333"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "Screen.mp4": {
+              "duration": 19.483333,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "19.483333",
+                  "nb_frames": "1169"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "ui": {
+      "v062": [
+        {
+          "what": "editor audio dark",
+          "shot": "shots/editor-audio-dark-v062.png"
+        },
+        {
+          "what": "editor audio light",
+          "shot": "shots/editor-audio-light-v062.png"
+        },
+        {
+          "what": "editor clips dark",
+          "shot": "shots/editor-clips-dark-v062.png"
+        },
+        {
+          "what": "editor clips light",
+          "shot": "shots/editor-clips-light-v062.png"
+        },
+        {
+          "what": "after studio recording, dark",
+          "shot": "shots/overlay-dark-after-v062.png",
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ]
+        }
+      ],
+      "base": [
+        {
+          "what": "editor audio dark",
+          "shot": "shots/editor-audio-dark-base.png"
+        },
+        {
+          "what": "editor audio light",
+          "shot": "shots/editor-audio-light-base.png"
+        },
+        {
+          "what": "editor clips dark",
+          "shot": "shots/editor-clips-dark-base.png"
+        },
+        {
+          "what": "editor clips light",
+          "shot": "shots/editor-clips-light-base.png"
+        },
+        {
+          "what": "after studio recording, dark",
+          "shot": "shots/overlay-dark-after-base.png",
+          "windows": [
+            [
+              795.0,
+              383.0,
+              330.0,
+              436.0,
+              " layer=3"
+            ]
+          ]
+        }
+      ],
+      "head": [
+        {
+          "what": "editor audio dark",
+          "shot": "shots/editor-audio-dark-head.png"
+        },
+        {
+          "what": "editor audio light",
+          "shot": "shots/editor-audio-light-head.png"
+        },
+        {
+          "what": "editor clips dark",
+          "shot": "shots/editor-clips-dark-head.png"
+        },
+        {
+          "what": "editor clips light",
+          "shot": "shots/editor-clips-light-head.png"
+        },
+        {
+          "what": "after studio recording, dark",
+          "shot": "shots/overlay-dark-after-head.png",
+          "windows": [
+            [
+              12.0,
+              929.0,
+              284.0,
+              174.0,
+              " layer=6"
+            ]
+          ]
+        }
+      ]
+    },
+    "hotkeys": {
+      "v062": [
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.75,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:21:10.697342Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:12.831693Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:21:13.429378Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-v062-0-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.84,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:21:38.497817Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:40.657783Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:21:41.262244Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-v062-0-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:22:06.315381Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:22:08.451732Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:23:58.561444Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:24:00.708360Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.72,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:26:09.565933Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:11.730120Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:26:12.349613Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-v062-1-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.72,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:26:37.624065Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:39.777380Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:26:40.406112Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-v062-1-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:27:47.661250Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:27:49.816132Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:29:40.297408Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:29:42.469419Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        }
+      ],
+      "base": [
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.83,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:21:19.912520Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:22.059114Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:21:22.708623Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-base-0-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.82,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:21:47.814167Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:49.949132Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:21:50.554243Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-base-0-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:22:57.793595Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:22:59.940646Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:24:50.066553Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:24:52.212130Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.83,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:26:00.190876Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:02.346462Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:26:02.996225Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-base-1-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.85,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:26:28.191958Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:30.344056Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:26:31.107856Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-base-1-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": false
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:26:56.078713Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:58.216499Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": false,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:28:48.701581Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:28:50.885759Z ERROR cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY: unknown action key=\"startRecording\""
+          ],
+          "projects": 0,
+          "recorded_mode": null,
+          "mode_ok": false,
+          "selection_kept": true
+        }
+      ],
+      "head": [
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.72,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:21:29.243162Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:31.402189Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startStudioRecording\" selected=Some(Instant)",
+            "2026-11-27T11:21:31.402263Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:21:32.052777Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-0-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.75,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:21:57.109838Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:21:59.255252Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startInstantRecording\" selected=Some(Studio)",
+            "2026-11-27T11:21:59.255302Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:21:59.847019Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-0-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.21 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 0,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.83,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:23:49.262323Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:23:51.410446Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startRecording\" selected=Some(Instant)",
+            "2026-11-27T11:23:51.410510Z  INFO cap_gpui::hotkeys: global hotkey action=StartRecording",
+            "2026-11-27T11:23:52.061570Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-0-instant-startRecording/recordings/Apple Virtual (Display) 2026-11-27 11.23 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 0,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.84,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:25:41.550471Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:25:43.698726Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startRecording\" selected=Some(Studio)",
+            "2026-11-27T11:25:43.698784Z  INFO cap_gpui::hotkeys: global hotkey action=StartRecording",
+            "2026-11-27T11:25:44.313035Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-0-studio-startRecording/recordings/Apple Virtual (Display) 2026-11-27 11.25 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startStudioRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.73,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:25:50.866106Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:25:53.013775Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startStudioRecording\" selected=Some(Instant)",
+            "2026-11-27T11:25:53.013835Z  INFO cap_gpui::hotkeys: global hotkey action=StartStudioRecording",
+            "2026-11-27T11:25:53.638137Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-1-instant-startStudioRecording/recordings/Apple Virtual (Display) 2026-11-27 11.25 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startInstantRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.84,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:26:18.848429Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:21.002383Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startInstantRecording\" selected=Some(Studio)",
+            "2026-11-27T11:26:21.002530Z  INFO cap_gpui::hotkeys: global hotkey action=StartInstantRecording",
+            "2026-11-27T11:26:21.613958Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-1-studio-startInstantRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "instant",
+          "action": "startRecording",
+          "expected": "instant",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.75,
+          "selected_after": "instant",
+          "log": [
+            "2026-11-27T11:26:46.880726Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:26:49.014515Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startRecording\" selected=Some(Instant)",
+            "2026-11-27T11:26:49.014656Z  INFO cap_gpui::hotkeys: global hotkey action=StartRecording",
+            "2026-11-27T11:26:49.623270Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-1-instant-startRecording/recordings/Apple Virtual (Display) 2026-11-27 11.26 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "instant",
+          "mode_ok": true,
+          "selection_kept": true
+        },
+        {
+          "round": 1,
+          "selected": "studio",
+          "action": "startRecording",
+          "expected": "studio",
+          "dispatched": true,
+          "recording_started": true,
+          "key_to_recording_s": 2.83,
+          "selected_after": "studio",
+          "log": [
+            "2026-11-27T11:28:39.232949Z  INFO cap_gpui::hotkeys: global hotkeys registered count=0",
+            "2026-11-27T11:28:41.401502Z  INFO cap_gpui::hotkeys: CAP_GPUI_AUTO_HOTKEY key=\"startRecording\" selected=Some(Studio)",
+            "2026-11-27T11:28:41.401628Z  INFO cap_gpui::hotkeys: global hotkey action=StartRecording",
+            "2026-11-27T11:28:42.087417Z  INFO cap_gpui::session: recording started dir=/var/folders/pm/cmklcsfj60nd7nfc79g8xmbc0000gn/T/rc064-shcoeb97/hk-head-1-studio-startRecording/recordings/Apple Virtual (Display) 2026-11-27 11.28 AM.cap"
+          ],
+          "projects": 1,
+          "recorded_mode": "studio",
+          "mode_ok": true,
+          "selection_kept": true
+        }
+      ]
+    },
+    "targets": {
+      "v062": [
+        {
+          "target": "display",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-display-recording-v062.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 1.9,
+            "rss_mean_mb": 119.0,
+            "rss_peak_mb": 119.0,
+            "rss_end_mb": 118.9
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.23,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.568144,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.568144",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.498667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.498667",
+                  "nb_frames": "539"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-window-recording-v062.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 1.9,
+            "rss_mean_mb": 118.7,
+            "rss_peak_mb": 118.7,
+            "rss_end_mb": 118.5
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.23,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.373767,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 660,
+                  "height": 432,
+                  "start_time": "0.000000",
+                  "duration": "11.373767",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.434667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.434667",
+                  "nb_frames": "536"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-area-recording-v062.png",
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 2.0,
+            "rss_mean_mb": 121.6,
+            "rss_peak_mb": 121.7,
+            "rss_end_mb": 121.5
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.24,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.627211,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.627211",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.712,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.712000",
+                  "nb_frames": "549"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "display",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 2.1,
+            "cpu_p95_pct": 2.1,
+            "rss_mean_mb": 120.0,
+            "rss_peak_mb": 120.0,
+            "rss_end_mb": 119.8
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.23,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.411667,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.411667",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x156f04560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 62 >= 62"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.349333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.349333",
+                  "nb_frames": "532"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 1.9,
+            "cpu_p95_pct": 1.9,
+            "rss_mean_mb": 118.8,
+            "rss_peak_mb": 118.9,
+            "rss_end_mb": 118.7
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.23,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.346456,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 646,
+                  "height": 418,
+                  "start_time": "0.000000",
+                  "duration": "11.346456",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x139607100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 96 >= 96"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.413333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.413333",
+                  "nb_frames": "535"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 1.1,
+            "cpu_p95_pct": 1.5,
+            "rss_mean_mb": 120.3,
+            "rss_peak_mb": 120.3,
+            "rss_end_mb": 120.2
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.11,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.642033,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.642033",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.712,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.712000",
+                  "nb_frames": "549"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ],
+      "base": [
+        {
+          "target": "display",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-display-recording-base.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 2.0,
+            "rss_mean_mb": 120.8,
+            "rss_peak_mb": 120.9,
+            "rss_end_mb": 120.6
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.25,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.400033,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.400033",
+                  "nb_frames": "10"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.456,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.456000",
+                  "nb_frames": "537"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-window-recording-base.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.5,
+            "cpu_p95_pct": 1.8,
+            "rss_mean_mb": 120.9,
+            "rss_peak_mb": 120.9,
+            "rss_end_mb": 120.7
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.13,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.402044,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 646,
+                  "height": 418,
+                  "start_time": "0.000000",
+                  "duration": "11.402044",
+                  "nb_frames": "10"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x132e07100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 202 >= 202"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.434667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.434667",
+                  "nb_frames": "536"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-area-recording-base.png",
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 1.4,
+            "cpu_p95_pct": 1.7,
+            "rss_mean_mb": 121.4,
+            "rss_peak_mb": 121.5,
+            "rss_end_mb": 121.3
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.22,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.838556,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.838556",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.904,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.904000",
+                  "nb_frames": "558"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "display",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.7,
+            "cpu_p95_pct": 1.7,
+            "rss_mean_mb": 121.8,
+            "rss_peak_mb": 121.9,
+            "rss_end_mb": 121.7
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.23,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.405244,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.405244",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x128e07100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 11 >= 11"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.306667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.306667",
+                  "nb_frames": "530"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 2.0,
+            "cpu_p95_pct": 2.0,
+            "rss_mean_mb": 120.7,
+            "rss_peak_mb": 120.8,
+            "rss_end_mb": 120.5
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.25,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.276711,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 646,
+                  "height": 418,
+                  "start_time": "0.000000",
+                  "duration": "11.276711",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x11f704560] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 11 >= 11"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.328,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.328000",
+                  "nb_frames": "531"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 2.0,
+            "cpu_p95_pct": 2.4,
+            "rss_mean_mb": 122.0,
+            "rss_peak_mb": 122.0,
+            "rss_end_mb": 121.8
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.24,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.887778,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.887778",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.968,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.968000",
+                  "nb_frames": "561"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ],
+      "head": [
+        {
+          "target": "display",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-display-recording-head.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.8,
+            "cpu_p95_pct": 2.2,
+            "rss_mean_mb": 126.9,
+            "rss_peak_mb": 126.9,
+            "rss_end_mb": 126.7
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.24,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.3825,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.382500",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x127607100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 340 >= 340"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.434667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.434667",
+                  "nb_frames": "536"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-window-recording-head.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.0,
+            "cpu_p95_pct": 1.0,
+            "rss_mean_mb": 126.1,
+            "rss_peak_mb": 126.2,
+            "rss_end_mb": 125.9
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.24,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.420511,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 646,
+                  "height": 418,
+                  "start_time": "0.000000",
+                  "duration": "11.420511",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x13e607100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 34 >= 34"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.477333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.477333",
+                  "nb_frames": "538"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 0,
+          "started": true,
+          "shot_recording": "shots/target-area-recording-head.png",
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.0,
+            "cpu_p95_pct": 1.0,
+            "rss_mean_mb": 128.1,
+            "rss_peak_mb": 128.1,
+            "rss_end_mb": 127.9
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.11,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.277322,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.277322",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.349333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.349333",
+                  "nb_frames": "532"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "display",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.4,
+            "cpu_p95_pct": 1.5,
+            "rss_mean_mb": 127.1,
+            "rss_peak_mb": 127.2,
+            "rss_end_mb": 126.9
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.25,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.382411,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1200,
+                  "start_time": "0.000000",
+                  "duration": "11.382411",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x147e07100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 340 >= 340"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.413333,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.413333",
+                  "nb_frames": "535"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "window",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 7,
+            "cpu_mean_pct": 1.6,
+            "cpu_p95_pct": 1.7,
+            "rss_mean_mb": 125.9,
+            "rss_peak_mb": 126.0,
+            "rss_end_mb": 125.8
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.13,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.396644,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 646,
+                  "height": 418,
+                  "start_time": "0.000000",
+                  "duration": "11.396644",
+                  "nb_frames": "9"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": [
+                  "[null @ 0x134e07100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 85 >= 85"
+                ]
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.434667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.434667",
+                  "nb_frames": "536"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        },
+        {
+          "target": "area",
+          "round": 1,
+          "started": true,
+          "recording_resources": {
+            "samples": 6,
+            "cpu_mean_pct": 1.7,
+            "cpu_p95_pct": 1.9,
+            "rss_mean_mb": 127.7,
+            "rss_peak_mb": 127.8,
+            "rss_end_mb": 127.5
+          },
+          "finished": true,
+          "stop_to_idle_s": 1.34,
+          "log_errors": [],
+          "status": {
+            "status": "Complete"
+          },
+          "local_media": {
+            "content/segments/segment-0/display.mp4": {
+              "duration": 11.344344,
+              "streams": [
+                {
+                  "codec_name": "h264",
+                  "codec_type": "video",
+                  "width": 1000,
+                  "height": 600,
+                  "start_time": "0.000000",
+                  "duration": "11.344344",
+                  "nb_frames": "3"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "content/segments/segment-0/audio-input.m4a": {
+              "duration": 11.434667,
+              "streams": [
+                {
+                  "codec_name": "aac",
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 1,
+                  "start_time": "0.000000",
+                  "duration": "11.434667",
+                  "nb_frames": "536"
+                }
+              ],
+              "decodes": {
+                "ok": true,
+                "errors": []
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
