@@ -1550,6 +1550,9 @@ async fn refresh_hidden_sink_filter(
     capturer: &Capturer,
     writers: Vec<sys::Pid>,
 ) -> anyhow::Result<HiddenSinkExclusion> {
+    if std::env::var_os("CAP_R4231_FAIL_REFRESH").is_some() {
+        return Err(anyhow!("injected refresh failure"));
+    }
     let shareable_content = sc::ShareableContent::current()
         .await
         .map_err(|e| anyhow!("Failed to get shareable content: {e}"))?;
