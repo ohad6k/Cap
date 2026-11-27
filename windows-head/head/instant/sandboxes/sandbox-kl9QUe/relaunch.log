@@ -1,0 +1,8 @@
+[2m2026-11-27T12:25:15.387204Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m660 [3mexecutable[0m[2m=[0mD:\a\Cap\Cap\apps\desktop-gpui\target\x86_64-pc-windows-msvc\debug\cap-gpui.exe
+[2m2026-11-27T12:25:15.389040Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=7304 started=2026-11-27T12:05:56.172Z version=0.6.3
+[2m2026-11-27T12:25:16.145230Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T12:25:16.145550Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mtrue [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T12:25:16.146302Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened [3mnumber[0m[2m=[0m786892
+[2m2026-11-27T12:25:16.154148Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m0 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m2
+[2m2026-11-27T12:25:16.434849Z[0m [33m WARN[0m [2mcap_recording::screenshot[0m[2m:[0m screenshot: no physical hardware adapter, fast path disabled [3merror[0m[2m=[0mNo physical hardware DXGI adapter available (all enumerated adapters were virtual or software)
+[2m2026-11-27T12:25:19.159290Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m13.6858 [3mrenderer_ms[0m[2m=[0mNone

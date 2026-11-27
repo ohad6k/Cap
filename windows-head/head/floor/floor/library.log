@@ -1,0 +1,12 @@
+[2m2026-11-27T12:04:18.992172Z[0m [32m INFO[0m [2mcap_gpui::startup[0m[2m:[0m Cap starting [3mversion[0m[2m=[0m"0.6.3" [3mpid[0m[2m=[0m7992 [3mexecutable[0m[2m=[0mD:\a\Cap\Cap\apps\desktop-gpui\target\x86_64-pc-windows-msvc\debug\cap-gpui.exe
+[2m2026-11-27T12:04:18.994006Z[0m [31mERROR[0m [2mcap_gpui::crash_capture[0m[2m:[0m the previous Cap session ended without a clean quit [3mprevious[0m[2m=[0mpid=3864 started=2026-11-27T12:04:02.647Z version=0.6.3
+[2m2026-11-27T12:04:19.566153Z[0m [32m INFO[0m [2mcap_gpui::hotkeys[0m[2m:[0m global hotkeys registered [3mcount[0m[2m=[0m0
+[2m2026-11-27T12:04:19.566499Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mtrue [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T12:04:19.567242Z[0m [32m INFO[0m [2mcap_gpui[0m[2m:[0m main window opened [3mnumber[0m[2m=[0m393418
+[2m2026-11-27T12:04:20.087138Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m main window hidden
+[2m2026-11-27T12:04:20.095874Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library scanned [3mitems[0m[2m=[0m1 [3mms[0m[2m=[0m8.8208
+[2m2026-11-27T12:04:20.096428Z[0m [32m INFO[0m [2mcap_gpui::main_window[0m[2m:[0m enumerated capture devices [3mcameras[0m[2m=[0m0 [3mmicrophones[0m[2m=[0m0 [3mdisplays[0m[2m=[0m1 [3mwindows[0m[2m=[0m1
+[2m2026-11-27T12:04:20.098390Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library window first paint [3mms[0m[2m=[0m530.9728
+[2m2026-11-27T12:04:20.132030Z[0m [32m INFO[0m [2mcap_gpui::library_window[0m[2m:[0m library visuals ready [3mhits[0m[2m=[0m0 [3mmisses[0m[2m=[0m1 [3mms[0m[2m=[0m35.429
+[2m2026-11-27T12:04:20.219398Z[0m [32m INFO[0m [2mcap_gpui::menus[0m[2m:[0m dock visibility synced [3mhide_dock_icon[0m[2m=[0mfalse [3mpanel_visible[0m[2m=[0mfalse [3mdock_visible[0m[2m=[0mfalse [3mshow[0m[2m=[0mtrue [3mpolicy[0m[2m=[0m-1
+[2m2026-11-27T12:04:22.587168Z[0m [32m INFO[0m [2mcap_gpui::app_windows[0m[2m:[0m launch render warmup finished [3mfonts_ms[0m[2m=[0m11.7258 [3mrenderer_ms[0m[2m=[0mNone

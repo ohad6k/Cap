@@ -1,0 +1,210 @@
+{
+  "tag": "floor",
+  "volume": "S:\\",
+  "total_mib": 6141,
+  "app": "D:\\a\\Cap\\Cap\\apps\\desktop-gpui\\target\\x86_64-pc-windows-msvc\\debug\\cap-gpui.exe",
+  "timing": {
+    "free_before_mib": 2300,
+    "warning_line": {
+      "available_bytes": 2343395328,
+      "recording_bytes": 68292359,
+      "finalization_bytes": 204877077
+    },
+    "marks": {
+      "warning": 1795780652.191493,
+      "stop_decision": 1795780922.279751,
+      "capture_stopped": 1795780922.348369,
+      "remux_complete": 1795780927.167006,
+      "finished": 1795780927.167648
+    },
+    "stop_line": {
+      "available_bytes": 1940316160,
+      "recording_bytes": 471220717,
+      "finalization_bytes": 1413662151
+    },
+    "free_at_capture_stop_mib": 1849.703125,
+    "recording_at_capture_stop_mib": 450.296875,
+    "lowest_free_during_save_mib": 949.36328125,
+    "peak_extra_during_save_mib": 900.33984375,
+    "peak_extra_multiple": 1.999,
+    "free_after_save_mib": 1849.58984375,
+    "save_secs": 4.819
+  },
+  "log": [
+    "2026-11-27T11:56:41.465011Z  INFO cap_gpui::main_window: enumerated capture devices cameras=0 microphones=0 displays=1 windows=2",
+    "2026-11-27T11:57:32.191493Z  WARN cap_gpui::session: Recording storage is low; stopping soon to save the recording available_bytes=2343395328 recording_bytes=68292359 finalization_bytes=204877077",
+    "2026-11-27T12:02:02.279751Z  WARN cap_gpui::session: Recording storage is low; stopping to save the recording available_bytes=1940316160 recording_bytes=471220717 finalization_bytes=1413662151",
+    "2026-11-27T12:02:02.348369Z  INFO cap_recording::studio_recording: Studio capture pipelines stopped elapsed_ms=67.1523",
+    "2026-11-27T12:02:03.667167Z  INFO cap_recording::recording_finalization: Validating finalized display video: \"S:\\\\recordings\\\\Generic PnP Monitor (Display) 2026-11-27 11.56 AM.cap\\\\.recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\\\staged\\\\content/segments\\\\segment-0\\\\display.mp4\"",
+    "2026-11-27T12:02:07.165571Z  INFO cap_gpui::recording: bridged camera blur into the project config mode=\"off\"",
+    "2026-11-27T12:02:07.167006Z  INFO cap_gpui::recording: Studio stop remux complete elapsed_ms=4813.4824",
+    "2026-11-27T12:02:07.167648Z  INFO cap_gpui::session: recording finished dir=S:\\recordings\\Generic PnP Monitor (Display) 2026-11-27 11.56 AM.cap"
+  ],
+  "normalization": {
+    "validating": 1,
+    "normalizing": 0
+  },
+  "projects": [
+    "Generic PnP Monitor (Display) 2026-11-27 11.56 AM.cap"
+  ],
+  "status_after_stop": "{\"status\": \"Complete\"}",
+  "crashed": false,
+  "capture_secs": 324.5131344795227,
+  "respawn_dirs": [],
+  "free_after_stop_mib": 1849,
+  "recording_bytes_after_stop": 472267463,
+  "listing": [
+    [
+      ".recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\original-project-config.json",
+      3318
+    ],
+    [
+      ".recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\original-recording-meta.json",
+      807
+    ],
+    [
+      ".recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\publication-receipt.json",
+      947
+    ],
+    [
+      ".recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\staged\\content\\cursors\\cursor_0.png",
+      485
+    ],
+    [
+      ".recovery-35db3fef-7ce7-41ff-9c2f-5145a710335d\\staged\\content\\cursors\\cursor_1.png",
+      217
+    ],
+    [
+      ".recovery.lock",
+      0
+    ],
+    [
+      "content\\cursors\\cursor_0.png",
+      485
+    ],
+    [
+      "content\\cursors\\cursor_1.png",
+      217
+    ],
+    [
+      "content\\segments\\segment-0\\cursor.json",
+      411
+    ],
+    [
+      "content\\segments\\segment-0\\display.mp4",
+      471900571
+    ],
+    [
+      "content\\segments\\segment-0\\keyboard.bin",
+      7
+    ],
+    [
+      "content\\segments\\segment-0\\start-times.json",
+      66
+    ],
+    [
+      "project-config.json",
+      3309
+    ],
+    [
+      "recording-meta.json",
+      809
+    ],
+    [
+      "screenshots\\display.jpg",
+      355814
+    ]
+  ],
+  "listing_count": 15,
+  "filler_mib": 3814,
+  "tracks": {
+    "files": [
+      {
+        "path": "content\\segments\\segment-0\\display.mp4",
+        "bytes": 471900571,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": 318.096878,
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "codec_name": "h264",
+            "nb_read_frames": "19948",
+            "nb_read_packets": "19948",
+            "width": 1024,
+            "height": 768,
+            "avg_frame_rate": "1795320000/28628719",
+            "sample_rate": null,
+            "channels": null,
+            "duration": "318.096878"
+          }
+        ],
+        "decode_errors": {
+          "count": 1399,
+          "tail": [
+            "[null @ 0000011b5324aa40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19030 >= 19030",
+            "[null @ 0000011b5324aa40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19045 >= 19045",
+            "[null @ 0000011b5324aa40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19058 >= 19058",
+            "[null @ 0000011b5324aa40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19060 >= 19060",
+            "[null @ 0000011b5324aa40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19075 >= 19075"
+          ],
+          "exit": 0
+        }
+      }
+    ],
+    "meta_paths": [
+      {
+        "path": "content/segments/segment-0/display.mp4",
+        "exists": true,
+        "is_dir": false
+      }
+    ],
+    "meta_segments": 1,
+    "meta": {
+      "platform": "Windows",
+      "pretty_name": "Generic PnP Monitor (Display) 2026-11-27 11.56 AM",
+      "sharing": null,
+      "segments": [
+        {
+          "display": {
+            "path": "content/segments/segment-0/display.mp4",
+            "fps": 60,
+            "start_time": 0.0083483
+          },
+          "cursor": "content/segments/segment-0/cursor.json",
+          "keyboard": "content/segments/segment-0/keyboard.bin"
+        }
+      ],
+      "cursors": {
+        "1": {
+          "imagePath": "content/cursors/cursor_1.png",
+          "hotspot": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "shape": null
+        },
+        "0": {
+          "imagePath": "content/cursors/cursor_0.png",
+          "hotspot": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "shape": "Windows|Arrow"
+        }
+      },
+      "status": {
+        "status": "Complete"
+      },
+      "cursorShapeVersion": 1
+    }
+  },
+  "relaunch_lines": [],
+  "library_visuals": "{\"version\":1,\"items\":{\"path:S:\\\\recordings\\\\Generic PnP Monitor (Display) 2026-11-27 11.56 AM.cap\":{\"stamp\":\"b128400242c49acc\",\"durationMs\":318096}}}",
+  "library_lines": [
+    "2026-11-27T12:04:20.095874Z  INFO cap_gpui::library_window: library scanned items=1 ms=8.8208",
+    "2026-11-27T12:04:20.098390Z  INFO cap_gpui::library_window: library window first paint ms=530.9728",
+    "2026-11-27T12:04:20.132030Z  INFO cap_gpui::library_window: library visuals ready hits=0 misses=1 ms=35.429"
+  ],
+  "status_final": "{\"status\": \"Complete\"}"
+}

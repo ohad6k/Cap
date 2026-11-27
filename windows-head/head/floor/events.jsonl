@@ -1,0 +1,38 @@
+{"scenario": "save", "tag": "floor", "free_mib": 6114, "total_mib": 6141, "kind": "start", "t": 1795780575.128994, "clock": "11:56:15"}
+{"target_mib": 2300, "free_mib": 2300, "filler_mib": 3814, "kind": "fill", "t": 1795780595.9169624, "clock": "11:56:35"}
+{"pids": [8020], "kind": "stimulus", "t": 1795780599.9377766, "clock": "11:56:39"}
+{"tag": "floor", "pid": 5652, "env": {"CAP_GPUI_AUTO_RECORD": "studio:7200"}, "app": "D:\\a\\Cap\\Cap\\apps\\desktop-gpui\\target\\x86_64-pc-windows-msvc\\debug\\cap-gpui.exe", "kind": "launch", "t": 1795780599.9497752, "clock": "11:56:39"}
+{"label": "floor", "file": "001-floor.png", "kind": "shot", "t": 1795780600.577285, "clock": "11:56:40"}
+{"kind": "capture-started", "t": 1795780604.5811596, "clock": "11:56:44"}
+{"label": "floor", "file": "002-floor.png", "kind": "shot", "t": 1795780631.161424, "clock": "11:57:11"}
+{"tag": "floor", "line": "2026-11-27T11:57:32.191493Z  WARN cap_gpui::session: Recording storage is low; stopping soon to save the recording available_bytes=2343395328 recording_bytes=68292359 finalization_bytes=204877077", "free_mib": 2230, "recording_mib": 68, "kind": "log", "t": 1795780653.1976247, "clock": "11:57:33"}
+{"label": "floor-transition", "file": "003-floor-transition.png", "kind": "shot", "t": 1795780653.7301552, "clock": "11:57:33"}
+{"label": "floor", "file": "004-floor.png", "kind": "shot", "t": 1795780684.2939517, "clock": "11:58:04"}
+{"label": "floor", "file": "005-floor.png", "kind": "shot", "t": 1795780714.868917, "clock": "11:58:34"}
+{"label": "floor", "file": "006-floor.png", "kind": "shot", "t": 1795780745.4385958, "clock": "11:59:05"}
+{"label": "floor", "file": "007-floor.png", "kind": "shot", "t": 1795780776.0060537, "clock": "11:59:36"}
+{"label": "floor", "file": "008-floor.png", "kind": "shot", "t": 1795780806.583771, "clock": "12:00:06"}
+{"label": "floor", "file": "009-floor.png", "kind": "shot", "t": 1795780837.157769, "clock": "12:00:37"}
+{"label": "floor", "file": "010-floor.png", "kind": "shot", "t": 1795780867.7477872, "clock": "12:01:07"}
+{"label": "floor", "file": "011-floor.png", "kind": "shot", "t": 1795780898.319573, "clock": "12:01:38"}
+{"tag": "floor", "line": "2026-11-27T12:02:02.279751Z  WARN cap_gpui::session: Recording storage is low; stopping to save the recording available_bytes=1940316160 recording_bytes=471220717 finalization_bytes=1413662151", "free_mib": 1849, "recording_mib": 450, "kind": "log", "t": 1795780922.3785818, "clock": "12:02:02"}
+{"label": "floor-transition", "file": "012-floor-transition.png", "kind": "shot", "t": 1795780922.924577, "clock": "12:02:02"}
+{"crashed": false, "capture_secs": 324.5131344795227, "kind": "loop-ended", "t": 1795780929.094294, "clock": "12:02:09"}
+{"label": "floor-stopping", "file": "013-floor-stopping.png", "kind": "shot", "t": 1795780929.4912825, "clock": "12:02:09"}
+{"label": "floor-after-stop", "file": "014-floor-after-stop.png", "kind": "shot", "t": 1795780930.77448, "clock": "12:02:10"}
+{"label": "floor-after-stop", "file": "015-floor-after-stop.png", "kind": "shot", "t": 1795780934.0758471, "clock": "12:02:14"}
+{"label": "floor-after-stop", "file": "016-floor-after-stop.png", "kind": "shot", "t": 1795780940.387665, "clock": "12:02:20"}
+{"label": "floor-settle", "kind": "timeout", "t": 1795781000.4197788, "clock": "12:03:20"}
+{"label": "floor-settled", "file": "017-floor-settled.png", "kind": "shot", "t": 1795781003.698972, "clock": "12:03:23"}
+{"tag": "floor", "code": 1, "kind": "kill", "t": 1795781003.7776423, "clock": "12:03:23"}
+{"tag": "relaunch", "pid": 3864, "env": {}, "app": "D:\\a\\Cap\\Cap\\apps\\desktop-gpui\\target\\x86_64-pc-windows-msvc\\debug\\cap-gpui.exe", "kind": "launch", "t": 1795781042.6052558, "clock": "12:04:02"}
+{"label": "relaunch", "kind": "timeout", "t": 1795781056.6211307, "clock": "12:04:16"}
+{"label": "floor-relaunch-main-window", "file": "018-floor-relaunch-main-window.png", "kind": "shot", "t": 1795781056.9257064, "clock": "12:04:16"}
+{"tag": "relaunch", "code": 1, "kind": "kill", "t": 1795781056.956999, "clock": "12:04:16"}
+{"tag": "library", "pid": 7992, "env": {"CAP_GPUI_AUTO_LIBRARY": "home"}, "app": "D:\\a\\Cap\\Cap\\apps\\desktop-gpui\\target\\x86_64-pc-windows-msvc\\debug\\cap-gpui.exe", "kind": "launch", "t": 1795781058.9611428, "clock": "12:04:18"}
+{"label": "library", "kind": "timeout", "t": 1795781072.9678228, "clock": "12:04:32"}
+{"label": "floor-library-window", "file": "019-floor-library-window.png", "kind": "shot", "t": 1795781073.2665615, "clock": "12:04:33"}
+{"label": "floor-library-window-later", "file": "020-floor-library-window-later.png", "kind": "shot", "t": 1795781089.557259, "clock": "12:04:49"}
+{"label": "floor-library-window-later", "file": "021-floor-library-window-later.png", "kind": "shot", "t": 1795781119.8626833, "clock": "12:05:19"}
+{"tag": "library", "code": 1, "kind": "kill", "t": 1795781119.893937, "clock": "12:05:19"}
+{"free_mib": 6114, "kind": "unfill", "t": 1795781123.3071647, "clock": "12:05:23"}
